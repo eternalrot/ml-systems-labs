@@ -1,0 +1,12 @@
+cpu Intel(R) Core(TM) i5-14400F
+physical_cores 10
+logical_cores 16
+ram_gb 31.8
+platform Windows-10-10.0.26200-SP0
+python 3.11.8
+torch 2.3.1+cpu
+onnxruntime 1.18.0
+numpy 1.26.4
+codecarbon 2.4.2
+power no battery sensor
+cpu_freq_mhz current=2500 max=2500

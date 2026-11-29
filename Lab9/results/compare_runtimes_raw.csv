@@ -1,0 +1,2001 @@
+batch,runtime,round,ms
+1,PyTorch,0,0.5813
+1,PyTorch,0,0.3703
+1,PyTorch,0,0.2961
+1,PyTorch,0,0.2945
+1,PyTorch,0,0.2882
+1,PyTorch,0,0.2693
+1,PyTorch,0,0.2816
+1,PyTorch,0,0.2975
+1,PyTorch,0,0.277
+1,PyTorch,0,0.2795
+1,PyTorch,0,0.2912
+1,PyTorch,0,0.2821
+1,PyTorch,0,0.28
+1,PyTorch,0,0.2806
+1,PyTorch,0,0.3129
+1,PyTorch,0,0.2783
+1,PyTorch,0,0.2869
+1,PyTorch,0,0.2693
+1,PyTorch,0,0.2693
+1,PyTorch,0,0.2758
+1,PyTorch,0,0.2816
+1,PyTorch,0,0.2917
+1,PyTorch,0,0.2794
+1,PyTorch,0,0.2783
+1,PyTorch,0,0.2714
+1,PyTorch,0,0.2737
+1,PyTorch,0,0.34
+1,PyTorch,0,0.2866
+1,PyTorch,0,0.2944
+1,PyTorch,0,0.2784
+1,PyTorch,0,0.2844
+1,PyTorch,0,0.2853
+1,PyTorch,0,0.2709
+1,PyTorch,0,0.2728
+1,PyTorch,0,0.2766
+1,PyTorch,0,0.2841
+1,PyTorch,0,0.2996
+1,PyTorch,0,0.2789
+1,PyTorch,0,0.2844
+1,PyTorch,0,0.2703
+1,PyTorch,0,0.2825
+1,PyTorch,0,0.2628
+1,PyTorch,0,0.2971
+1,PyTorch,0,0.3031
+1,PyTorch,0,0.2815
+1,PyTorch,0,0.5261
+1,PyTorch,0,0.3007
+1,PyTorch,0,0.3086
+1,PyTorch,0,0.2875
+1,PyTorch,0,0.282
+1,PyTorch,0,0.2763
+1,PyTorch,0,0.3112
+1,PyTorch,0,0.287
+1,PyTorch,0,0.2827
+1,PyTorch,0,0.3053
+1,PyTorch,0,0.2948
+1,PyTorch,0,0.2861
+1,PyTorch,0,0.2881
+1,PyTorch,0,0.3043
+1,PyTorch,0,0.281
+1,PyTorch,0,0.2908
+1,PyTorch,0,0.2911
+1,PyTorch,0,0.2725
+1,PyTorch,0,0.2804
+1,PyTorch,0,0.2774
+1,PyTorch,0,0.3277
+1,PyTorch,0,0.299
+1,PyTorch,0,0.2869
+1,PyTorch,0,0.4091
+1,PyTorch,0,0.3068
+1,PyTorch,0,0.2922
+1,PyTorch,0,0.2812
+1,PyTorch,0,0.2904
+1,PyTorch,0,0.2994
+1,PyTorch,0,0.292
+1,PyTorch,0,0.2822
+1,PyTorch,0,0.2895
+1,PyTorch,0,0.2947
+1,PyTorch,0,0.2881
+1,PyTorch,0,0.2928
+1,PyTorch,0,0.31
+1,PyTorch,0,0.2932
+1,PyTorch,0,0.2844
+1,PyTorch,0,0.2956
+1,PyTorch,0,0.2859
+1,PyTorch,0,0.2866
+1,PyTorch,0,0.2995
+1,PyTorch,0,0.3119
+1,PyTorch,0,0.2924
+1,PyTorch,0,0.2924
+1,PyTorch,0,0.2859
+1,PyTorch,0,0.2913
+1,PyTorch,0,0.2958
+1,PyTorch,0,0.2947
+1,PyTorch,0,0.2939
+1,PyTorch,0,0.2799
+1,PyTorch,0,0.2806
+1,PyTorch,0,0.2906
+1,PyTorch,0,0.4398
+1,PyTorch,0,0.3407
+1,ONNX Runtime,0,0.3342
+1,ONNX Runtime,0,0.1937
+1,ONNX Runtime,0,0.1143
+1,ONNX Runtime,0,0.1101
+1,ONNX Runtime,0,0.1187
+1,ONNX Runtime,0,0.1142
+1,ONNX Runtime,0,0.1095
+1,ONNX Runtime,0,0.1063
+1,ONNX Runtime,0,0.1059
+1,ONNX Runtime,0,0.1057
+1,ONNX Runtime,0,0.1054
+1,ONNX Runtime,0,0.1057
+1,ONNX Runtime,0,0.1056
+1,ONNX Runtime,0,0.1053
+1,ONNX Runtime,0,0.1368
+1,ONNX Runtime,0,0.1167
+1,ONNX Runtime,0,0.1079
+1,ONNX Runtime,0,0.1049
+1,ONNX Runtime,0,0.1045
+1,ONNX Runtime,0,0.104
+1,ONNX Runtime,0,0.1041
+1,ONNX Runtime,0,0.1043
+1,ONNX Runtime,0,0.1048
+1,ONNX Runtime,0,0.1047
+1,ONNX Runtime,0,0.1047
+1,ONNX Runtime,0,0.1035
+1,ONNX Runtime,0,0.1036
+1,ONNX Runtime,0,0.1036
+1,ONNX Runtime,0,0.1234
+1,ONNX Runtime,0,0.1055
+1,ONNX Runtime,0,0.1035
+1,ONNX Runtime,0,0.1043
+1,ONNX Runtime,0,0.1038
+1,ONNX Runtime,0,0.1036
+1,ONNX Runtime,0,0.1036
+1,ONNX Runtime,0,0.1038
+1,ONNX Runtime,0,0.1034
+1,ONNX Runtime,0,0.233
+1,ONNX Runtime,0,0.1628
+1,ONNX Runtime,0,0.1193
+1,ONNX Runtime,0,0.1148
+1,ONNX Runtime,0,0.1131
+1,ONNX Runtime,0,0.1121
+1,ONNX Runtime,0,0.1121
+1,ONNX Runtime,0,0.2075
+1,ONNX Runtime,0,0.1458
+1,ONNX Runtime,0,0.1083
+1,ONNX Runtime,0,0.1048
+1,ONNX Runtime,0,0.1044
+1,ONNX Runtime,0,0.1044
+1,ONNX Runtime,0,0.1041
+1,ONNX Runtime,0,0.1043
+1,ONNX Runtime,0,0.2753
+1,ONNX Runtime,0,0.1503
+1,ONNX Runtime,0,0.1096
+1,ONNX Runtime,0,0.1043
+1,ONNX Runtime,0,0.1034
+1,ONNX Runtime,0,0.1028
+1,ONNX Runtime,0,0.1031
+1,ONNX Runtime,0,0.1027
+1,ONNX Runtime,0,0.1034
+1,ONNX Runtime,0,0.1029
+1,ONNX Runtime,0,0.103
+1,ONNX Runtime,0,0.103
+1,ONNX Runtime,0,0.1029
+1,ONNX Runtime,0,0.1029
+1,ONNX Runtime,0,0.1026
+1,ONNX Runtime,0,0.1023
+1,ONNX Runtime,0,0.1149
+1,ONNX Runtime,0,0.1065
+1,ONNX Runtime,0,0.1035
+1,ONNX Runtime,0,0.1028
+1,ONNX Runtime,0,0.1027
+1,ONNX Runtime,0,0.1021
+1,ONNX Runtime,0,0.1021
+1,ONNX Runtime,0,0.1022
+1,ONNX Runtime,0,0.102
+1,ONNX Runtime,0,0.1023
+1,ONNX Runtime,0,0.1025
+1,ONNX Runtime,0,0.1023
+1,ONNX Runtime,0,0.1017
+1,ONNX Runtime,0,0.1031
+1,ONNX Runtime,0,0.1027
+1,ONNX Runtime,0,0.1021
+1,ONNX Runtime,0,0.1024
+1,ONNX Runtime,0,0.102
+1,ONNX Runtime,0,0.1017
+1,ONNX Runtime,0,0.1101
+1,ONNX Runtime,0,0.1063
+1,ONNX Runtime,0,0.1024
+1,ONNX Runtime,0,0.1018
+1,ONNX Runtime,0,0.1016
+1,ONNX Runtime,0,0.1021
+1,ONNX Runtime,0,0.1024
+1,ONNX Runtime,0,0.1016
+1,ONNX Runtime,0,0.1024
+1,ONNX Runtime,0,0.1019
+1,ONNX Runtime,0,0.102
+1,ONNX Runtime,0,0.1024
+1,ONNX Runtime,0,0.1018
+1,ONNX Runtime,1,0.3286
+1,ONNX Runtime,1,0.1911
+1,ONNX Runtime,1,0.1139
+1,ONNX Runtime,1,0.1059
+1,ONNX Runtime,1,0.1058
+1,ONNX Runtime,1,0.1052
+1,ONNX Runtime,1,0.1056
+1,ONNX Runtime,1,0.1052
+1,ONNX Runtime,1,0.1054
+1,ONNX Runtime,1,0.1043
+1,ONNX Runtime,1,0.1129
+1,ONNX Runtime,1,0.1096
+1,ONNX Runtime,1,0.1046
+1,ONNX Runtime,1,0.1044
+1,ONNX Runtime,1,0.1043
+1,ONNX Runtime,1,0.1042
+1,ONNX Runtime,1,0.1207
+1,ONNX Runtime,1,0.1105
+1,ONNX Runtime,1,0.1056
+1,ONNX Runtime,1,0.1049
+1,ONNX Runtime,1,0.1039
+1,ONNX Runtime,1,0.1035
+1,ONNX Runtime,1,0.1041
+1,ONNX Runtime,1,0.104
+1,ONNX Runtime,1,0.1034
+1,ONNX Runtime,1,0.1045
+1,ONNX Runtime,1,0.1038
+1,ONNX Runtime,1,0.1038
+1,ONNX Runtime,1,0.1039
+1,ONNX Runtime,1,0.1121
+1,ONNX Runtime,1,0.1081
+1,ONNX Runtime,1,0.1039
+1,ONNX Runtime,1,0.104
+1,ONNX Runtime,1,0.1041
+1,ONNX Runtime,1,0.1036
+1,ONNX Runtime,1,0.2425
+1,ONNX Runtime,1,0.1275
+1,ONNX Runtime,1,0.1091
+1,ONNX Runtime,1,0.1067
+1,ONNX Runtime,1,0.1055
+1,ONNX Runtime,1,0.1038
+1,ONNX Runtime,1,0.1036
+1,ONNX Runtime,1,0.1038
+1,ONNX Runtime,1,0.1058
+1,ONNX Runtime,1,0.104
+1,ONNX Runtime,1,0.1037
+1,ONNX Runtime,1,0.104
+1,ONNX Runtime,1,0.1035
+1,ONNX Runtime,1,0.1036
+1,ONNX Runtime,1,0.1035
+1,ONNX Runtime,1,0.1146
+1,ONNX Runtime,1,0.1076
+1,ONNX Runtime,1,0.1033
+1,ONNX Runtime,1,0.1035
+1,ONNX Runtime,1,0.1036
+1,ONNX Runtime,1,0.1039
+1,ONNX Runtime,1,0.1034
+1,ONNX Runtime,1,0.1033
+1,ONNX Runtime,1,0.1033
+1,ONNX Runtime,1,0.1032
+1,ONNX Runtime,1,0.1031
+1,ONNX Runtime,1,0.1027
+1,ONNX Runtime,1,0.1461
+1,ONNX Runtime,1,0.1061
+1,ONNX Runtime,1,0.1038
+1,ONNX Runtime,1,0.1034
+1,ONNX Runtime,1,0.1025
+1,ONNX Runtime,1,0.1033
+1,ONNX Runtime,1,0.103
+1,ONNX Runtime,1,0.1113
+1,ONNX Runtime,1,0.1069
+1,ONNX Runtime,1,0.1032
+1,ONNX Runtime,1,0.1031
+1,ONNX Runtime,1,0.1029
+1,ONNX Runtime,1,0.1029
+1,ONNX Runtime,1,0.1029
+1,ONNX Runtime,1,0.1071
+1,ONNX Runtime,1,0.1076
+1,ONNX Runtime,1,0.1025
+1,ONNX Runtime,1,0.1025
+1,ONNX Runtime,1,0.1032
+1,ONNX Runtime,1,0.103
+1,ONNX Runtime,1,0.1038
+1,ONNX Runtime,1,0.1025
+1,ONNX Runtime,1,0.1022
+1,ONNX Runtime,1,0.1111
+1,ONNX Runtime,1,0.1074
+1,ONNX Runtime,1,0.1032
+1,ONNX Runtime,1,0.1027
+1,ONNX Runtime,1,0.1024
+1,ONNX Runtime,1,0.1022
+1,ONNX Runtime,1,0.1024
+1,ONNX Runtime,1,0.1023
+1,ONNX Runtime,1,0.1031
+1,ONNX Runtime,1,0.1024
+1,ONNX Runtime,1,0.1022
+1,ONNX Runtime,1,0.1025
+1,ONNX Runtime,1,0.1026
+1,ONNX Runtime,1,0.1025
+1,ONNX Runtime,1,0.1023
+1,PyTorch,1,0.5531
+1,PyTorch,1,0.4067
+1,PyTorch,1,0.297
+1,PyTorch,1,0.3062
+1,PyTorch,1,0.2865
+1,PyTorch,1,0.271
+1,PyTorch,1,0.281
+1,PyTorch,1,0.2798
+1,PyTorch,1,0.2797
+1,PyTorch,1,0.2779
+1,PyTorch,1,0.3093
+1,PyTorch,1,0.2857
+1,PyTorch,1,0.2801
+1,PyTorch,1,0.2817
+1,PyTorch,1,0.293
+1,PyTorch,1,0.272
+1,PyTorch,1,0.2845
+1,PyTorch,1,0.2901
+1,PyTorch,1,0.2769
+1,PyTorch,1,0.2762
+1,PyTorch,1,0.2825
+1,PyTorch,1,0.2787
+1,PyTorch,1,0.2704
+1,PyTorch,1,0.2921
+1,PyTorch,1,0.2818
+1,PyTorch,1,0.2758
+1,PyTorch,1,0.2849
+1,PyTorch,1,0.3056
+1,PyTorch,1,0.2801
+1,PyTorch,1,0.2875
+1,PyTorch,1,0.3
+1,PyTorch,1,0.2883
+1,PyTorch,1,0.2723
+1,PyTorch,1,0.2733
+1,PyTorch,1,0.2733
+1,PyTorch,1,0.2688
+1,PyTorch,1,0.3031
+1,PyTorch,1,0.2902
+1,PyTorch,1,0.2859
+1,PyTorch,1,0.2718
+1,PyTorch,1,0.2821
+1,PyTorch,1,0.2633
+1,PyTorch,1,0.2931
+1,PyTorch,1,0.2967
+1,PyTorch,1,0.2849
+1,PyTorch,1,0.2839
+1,PyTorch,1,0.275
+1,PyTorch,1,0.2759
+1,PyTorch,1,0.2665
+1,PyTorch,1,0.296
+1,PyTorch,1,0.2732
+1,PyTorch,1,0.2816
+1,PyTorch,1,0.2781
+1,PyTorch,1,0.2775
+1,PyTorch,1,0.3578
+1,PyTorch,1,0.2973
+1,PyTorch,1,0.2924
+1,PyTorch,1,0.2843
+1,PyTorch,1,0.282
+1,PyTorch,1,0.2695
+1,PyTorch,1,0.2824
+1,PyTorch,1,0.2659
+1,PyTorch,1,0.2623
+1,PyTorch,1,0.2946
+1,PyTorch,1,0.2797
+1,PyTorch,1,0.2843
+1,PyTorch,1,0.2732
+1,PyTorch,1,0.2689
+1,PyTorch,1,0.2744
+1,PyTorch,1,0.2783
+1,PyTorch,1,0.2959
+1,PyTorch,1,0.2707
+1,PyTorch,1,0.2768
+1,PyTorch,1,0.2632
+1,PyTorch,1,0.2762
+1,PyTorch,1,0.2686
+1,PyTorch,1,0.2928
+1,PyTorch,1,0.2918
+1,PyTorch,1,0.2785
+1,PyTorch,1,0.2803
+1,PyTorch,1,0.2797
+1,PyTorch,1,0.4313
+1,PyTorch,1,0.2975
+1,PyTorch,1,0.325
+1,PyTorch,1,0.2914
+1,PyTorch,1,0.2846
+1,PyTorch,1,0.2969
+1,PyTorch,1,0.2931
+1,PyTorch,1,0.289
+1,PyTorch,1,0.2882
+1,PyTorch,1,0.303
+1,PyTorch,1,0.2927
+1,PyTorch,1,0.2942
+1,PyTorch,1,0.2776
+1,PyTorch,1,0.2781
+1,PyTorch,1,0.3014
+1,PyTorch,1,0.28
+1,PyTorch,1,0.2868
+1,PyTorch,1,0.3023
+1,PyTorch,1,0.2982
+1,PyTorch,2,0.5546
+1,PyTorch,2,0.3741
+1,PyTorch,2,0.301
+1,PyTorch,2,0.3003
+1,PyTorch,2,0.296
+1,PyTorch,2,0.303
+1,PyTorch,2,0.3044
+1,PyTorch,2,0.2921
+1,PyTorch,2,0.2848
+1,PyTorch,2,0.2965
+1,PyTorch,2,0.3038
+1,PyTorch,2,0.2967
+1,PyTorch,2,0.3385
+1,PyTorch,2,0.3177
+1,PyTorch,2,0.2939
+1,PyTorch,2,0.2877
+1,PyTorch,2,0.2991
+1,PyTorch,2,0.3399
+1,PyTorch,2,0.3064
+1,PyTorch,2,0.3039
+1,PyTorch,2,0.4628
+1,PyTorch,2,0.3003
+1,PyTorch,2,0.2852
+1,PyTorch,2,0.291
+1,PyTorch,2,0.2844
+1,PyTorch,2,0.3102
+1,PyTorch,2,0.518
+1,PyTorch,2,0.3357
+1,PyTorch,2,0.2879
+1,PyTorch,2,0.2858
+1,PyTorch,2,0.2883
+1,PyTorch,2,0.2846
+1,PyTorch,2,0.3055
+1,PyTorch,2,0.2831
+1,PyTorch,2,0.277
+1,PyTorch,2,0.2865
+1,PyTorch,2,0.3004
+1,PyTorch,2,0.2806
+1,PyTorch,2,0.2965
+1,PyTorch,2,0.296
+1,PyTorch,2,0.2895
+1,PyTorch,2,0.2689
+1,PyTorch,2,0.2883
+1,PyTorch,2,0.2889
+1,PyTorch,2,0.2728
+1,PyTorch,2,0.2916
+1,PyTorch,2,0.3418
+1,PyTorch,2,0.2845
+1,PyTorch,2,0.2711
+1,PyTorch,2,0.2835
+1,PyTorch,2,0.275
+1,PyTorch,2,0.2904
+1,PyTorch,2,0.2998
+1,PyTorch,2,0.3481
+1,PyTorch,2,0.317
+1,PyTorch,2,0.289
+1,PyTorch,2,0.2851
+1,PyTorch,2,0.2859
+1,PyTorch,2,0.2897
+1,PyTorch,2,0.2941
+1,PyTorch,2,0.2954
+1,PyTorch,2,0.2771
+1,PyTorch,2,0.2688
+1,PyTorch,2,0.2792
+1,PyTorch,2,0.2771
+1,PyTorch,2,0.2893
+1,PyTorch,2,0.2971
+1,PyTorch,2,0.28
+1,PyTorch,2,0.2854
+1,PyTorch,2,0.2843
+1,PyTorch,2,0.2789
+1,PyTorch,2,0.2719
+1,PyTorch,2,0.2871
+1,PyTorch,2,0.2821
+1,PyTorch,2,0.2907
+1,PyTorch,2,0.2797
+1,PyTorch,2,0.2851
+1,PyTorch,2,0.2874
+1,PyTorch,2,0.2834
+1,PyTorch,2,0.5145
+1,PyTorch,2,0.2958
+1,PyTorch,2,0.2842
+1,PyTorch,2,0.2736
+1,PyTorch,2,0.2847
+1,PyTorch,2,0.2773
+1,PyTorch,2,0.2996
+1,PyTorch,2,0.2743
+1,PyTorch,2,0.3353
+1,PyTorch,2,0.3388
+1,PyTorch,2,0.2996
+1,PyTorch,2,0.3082
+1,PyTorch,2,0.2988
+1,PyTorch,2,0.2973
+1,PyTorch,2,0.2965
+1,PyTorch,2,0.2918
+1,PyTorch,2,0.2779
+1,PyTorch,2,0.2809
+1,PyTorch,2,0.3098
+1,PyTorch,2,0.2892
+1,PyTorch,2,0.2869
+1,ONNX Runtime,2,0.3422
+1,ONNX Runtime,2,0.2036
+1,ONNX Runtime,2,0.1189
+1,ONNX Runtime,2,0.1082
+1,ONNX Runtime,2,0.1058
+1,ONNX Runtime,2,0.105
+1,ONNX Runtime,2,0.1045
+1,ONNX Runtime,2,0.1103
+1,ONNX Runtime,2,0.1062
+1,ONNX Runtime,2,0.1047
+1,ONNX Runtime,2,0.1044
+1,ONNX Runtime,2,0.1042
+1,ONNX Runtime,2,0.1088
+1,ONNX Runtime,2,0.1063
+1,ONNX Runtime,2,0.1047
+1,ONNX Runtime,2,0.1043
+1,ONNX Runtime,2,0.1037
+1,ONNX Runtime,2,0.104
+1,ONNX Runtime,2,0.1043
+1,ONNX Runtime,2,0.1125
+1,ONNX Runtime,2,0.1113
+1,ONNX Runtime,2,0.1169
+1,ONNX Runtime,2,0.1804
+1,ONNX Runtime,2,0.1114
+1,ONNX Runtime,2,0.1057
+1,ONNX Runtime,2,0.1048
+1,ONNX Runtime,2,0.1044
+1,ONNX Runtime,2,0.1047
+1,ONNX Runtime,2,0.1046
+1,ONNX Runtime,2,0.1043
+1,ONNX Runtime,2,0.1074
+1,ONNX Runtime,2,0.1049
+1,ONNX Runtime,2,0.1039
+1,ONNX Runtime,2,0.1038
+1,ONNX Runtime,2,0.1036
+1,ONNX Runtime,2,0.1122
+1,ONNX Runtime,2,0.108
+1,ONNX Runtime,2,0.1039
+1,ONNX Runtime,2,0.1036
+1,ONNX Runtime,2,0.1073
+1,ONNX Runtime,2,0.1052
+1,ONNX Runtime,2,0.1034
+1,ONNX Runtime,2,0.1033
+1,ONNX Runtime,2,0.1034
+1,ONNX Runtime,2,0.1028
+1,ONNX Runtime,2,0.1029
+1,ONNX Runtime,2,0.1027
+1,ONNX Runtime,2,0.1026
+1,ONNX Runtime,2,0.1027
+1,ONNX Runtime,2,0.1057
+1,ONNX Runtime,2,0.1046
+1,ONNX Runtime,2,0.1036
+1,ONNX Runtime,2,0.1036
+1,ONNX Runtime,2,0.1033
+1,ONNX Runtime,2,0.1115
+1,ONNX Runtime,2,0.1071
+1,ONNX Runtime,2,0.1035
+1,ONNX Runtime,2,0.1034
+1,ONNX Runtime,2,0.1063
+1,ONNX Runtime,2,0.1042
+1,ONNX Runtime,2,0.1036
+1,ONNX Runtime,2,0.1027
+1,ONNX Runtime,2,0.1032
+1,ONNX Runtime,2,0.103
+1,ONNX Runtime,2,0.1031
+1,ONNX Runtime,2,0.1031
+1,ONNX Runtime,2,0.1032
+1,ONNX Runtime,2,0.103
+1,ONNX Runtime,2,0.109
+1,ONNX Runtime,2,0.1064
+1,ONNX Runtime,2,0.1041
+1,ONNX Runtime,2,0.1117
+1,ONNX Runtime,2,0.1077
+1,ONNX Runtime,2,0.1122
+1,ONNX Runtime,2,0.1059
+1,ONNX Runtime,2,0.1042
+1,ONNX Runtime,2,0.1047
+1,ONNX Runtime,2,0.1047
+1,ONNX Runtime,2,0.1045
+1,ONNX Runtime,2,0.1273
+1,ONNX Runtime,2,0.1835
+1,ONNX Runtime,2,0.1417
+1,ONNX Runtime,2,0.1177
+1,ONNX Runtime,2,0.1094
+1,ONNX Runtime,2,0.1102
+1,ONNX Runtime,2,0.1046
+1,ONNX Runtime,2,0.1039
+1,ONNX Runtime,2,0.1037
+1,ONNX Runtime,2,0.1036
+1,ONNX Runtime,2,0.1035
+1,ONNX Runtime,2,0.1583
+1,ONNX Runtime,2,0.1091
+1,ONNX Runtime,2,0.1041
+1,ONNX Runtime,2,0.1043
+1,ONNX Runtime,2,0.1038
+1,ONNX Runtime,2,0.1033
+1,ONNX Runtime,2,0.1034
+1,ONNX Runtime,2,0.1033
+1,ONNX Runtime,2,0.1039
+1,ONNX Runtime,2,0.1153
+1,ONNX Runtime,3,0.3244
+1,ONNX Runtime,3,0.1941
+1,ONNX Runtime,3,0.1129
+1,ONNX Runtime,3,0.1082
+1,ONNX Runtime,3,0.1074
+1,ONNX Runtime,3,0.1051
+1,ONNX Runtime,3,0.1049
+1,ONNX Runtime,3,0.1043
+1,ONNX Runtime,3,0.1048
+1,ONNX Runtime,3,0.2448
+1,ONNX Runtime,3,0.2009
+1,ONNX Runtime,3,0.1511
+1,ONNX Runtime,3,0.1093
+1,ONNX Runtime,3,0.1068
+1,ONNX Runtime,3,0.1052
+1,ONNX Runtime,3,0.1045
+1,ONNX Runtime,3,0.1147
+1,ONNX Runtime,3,0.1096
+1,ONNX Runtime,3,0.1057
+1,ONNX Runtime,3,0.1051
+1,ONNX Runtime,3,0.105
+1,ONNX Runtime,3,0.1066
+1,ONNX Runtime,3,0.1098
+1,ONNX Runtime,3,0.1104
+1,ONNX Runtime,3,0.1079
+1,ONNX Runtime,3,0.1333
+1,ONNX Runtime,3,0.189
+1,ONNX Runtime,3,0.1314
+1,ONNX Runtime,3,0.1667
+1,ONNX Runtime,3,0.1188
+1,ONNX Runtime,3,0.1146
+1,ONNX Runtime,3,0.1733
+1,ONNX Runtime,3,0.1777
+1,ONNX Runtime,3,0.1167
+1,ONNX Runtime,3,0.1125
+1,ONNX Runtime,3,0.1115
+1,ONNX Runtime,3,0.1121
+1,ONNX Runtime,3,0.1194
+1,ONNX Runtime,3,0.1173
+1,ONNX Runtime,3,0.1121
+1,ONNX Runtime,3,0.1151
+1,ONNX Runtime,3,0.1184
+1,ONNX Runtime,3,0.1114
+1,ONNX Runtime,3,0.1119
+1,ONNX Runtime,3,0.1115
+1,ONNX Runtime,3,0.1111
+1,ONNX Runtime,3,0.1113
+1,ONNX Runtime,3,0.111
+1,ONNX Runtime,3,0.111
+1,ONNX Runtime,3,0.1517
+1,ONNX Runtime,3,0.1175
+1,ONNX Runtime,3,0.1114
+1,ONNX Runtime,3,0.1115
+1,ONNX Runtime,3,0.111
+1,ONNX Runtime,3,0.1108
+1,ONNX Runtime,3,0.1198
+1,ONNX Runtime,3,0.1155
+1,ONNX Runtime,3,0.1104
+1,ONNX Runtime,3,0.1104
+1,ONNX Runtime,3,0.1105
+1,ONNX Runtime,3,0.1103
+1,ONNX Runtime,3,0.1107
+1,ONNX Runtime,3,0.1105
+1,ONNX Runtime,3,0.1105
+1,ONNX Runtime,3,0.1106
+1,ONNX Runtime,3,0.1105
+1,ONNX Runtime,3,0.1111
+1,ONNX Runtime,3,0.536
+1,ONNX Runtime,3,0.1436
+1,ONNX Runtime,3,0.1938
+1,ONNX Runtime,3,0.2034
+1,ONNX Runtime,3,0.189
+1,ONNX Runtime,3,0.1254
+1,ONNX Runtime,3,0.1098
+1,ONNX Runtime,3,0.1069
+1,ONNX Runtime,3,0.1071
+1,ONNX Runtime,3,0.1063
+1,ONNX Runtime,3,0.1069
+1,ONNX Runtime,3,0.1066
+1,ONNX Runtime,3,0.1062
+1,ONNX Runtime,3,0.1171
+1,ONNX Runtime,3,0.1105
+1,ONNX Runtime,3,0.106
+1,ONNX Runtime,3,0.1062
+1,ONNX Runtime,3,0.1058
+1,ONNX Runtime,3,0.1057
+1,ONNX Runtime,3,0.106
+1,ONNX Runtime,3,0.1056
+1,ONNX Runtime,3,0.1056
+1,ONNX Runtime,3,0.1057
+1,ONNX Runtime,3,0.1059
+1,ONNX Runtime,3,0.1056
+1,ONNX Runtime,3,0.1229
+1,ONNX Runtime,3,0.112
+1,ONNX Runtime,3,0.1066
+1,ONNX Runtime,3,0.1062
+1,ONNX Runtime,3,0.1074
+1,ONNX Runtime,3,0.106
+1,ONNX Runtime,3,0.1056
+1,ONNX Runtime,3,0.1147
+1,PyTorch,3,0.6567
+1,PyTorch,3,0.3784
+1,PyTorch,3,0.3127
+1,PyTorch,3,0.3085
+1,PyTorch,3,0.2956
+1,PyTorch,3,0.2817
+1,PyTorch,3,0.3137
+1,PyTorch,3,0.2884
+1,PyTorch,3,0.281
+1,PyTorch,3,0.3035
+1,PyTorch,3,0.3042
+1,PyTorch,3,0.2924
+1,PyTorch,3,0.3039
+1,PyTorch,3,0.3191
+1,PyTorch,3,0.2913
+1,PyTorch,3,0.2847
+1,PyTorch,3,0.314
+1,PyTorch,3,0.2833
+1,PyTorch,3,0.2822
+1,PyTorch,3,0.3022
+1,PyTorch,3,0.2966
+1,PyTorch,3,0.2891
+1,PyTorch,3,0.3041
+1,PyTorch,3,0.3362
+1,PyTorch,3,0.2859
+1,PyTorch,3,0.2839
+1,PyTorch,3,0.3139
+1,PyTorch,3,0.2951
+1,PyTorch,3,0.2872
+1,PyTorch,3,0.3056
+1,PyTorch,3,0.3046
+1,PyTorch,3,0.3145
+1,PyTorch,3,0.2864
+1,PyTorch,3,0.3968
+1,PyTorch,3,0.3012
+1,PyTorch,3,0.2825
+1,PyTorch,3,0.2998
+1,PyTorch,3,0.4567
+1,PyTorch,3,0.3526
+1,PyTorch,3,0.3104
+1,PyTorch,3,0.3034
+1,PyTorch,3,0.2823
+1,PyTorch,3,0.3119
+1,PyTorch,3,0.3062
+1,PyTorch,3,0.282
+1,PyTorch,3,0.2939
+1,PyTorch,3,0.2842
+1,PyTorch,3,0.2856
+1,PyTorch,3,0.277
+1,PyTorch,3,0.2992
+1,PyTorch,3,0.2901
+1,PyTorch,3,0.2961
+1,PyTorch,3,0.2903
+1,PyTorch,3,0.2884
+1,PyTorch,3,0.2918
+1,PyTorch,3,0.2922
+1,PyTorch,3,0.3054
+1,PyTorch,3,0.3289
+1,PyTorch,3,0.2949
+1,PyTorch,3,0.2819
+1,PyTorch,3,0.294
+1,PyTorch,3,0.2795
+1,PyTorch,3,0.2762
+1,PyTorch,3,0.305
+1,PyTorch,3,0.2888
+1,PyTorch,3,0.3333
+1,PyTorch,3,0.4001
+1,PyTorch,3,0.2943
+1,PyTorch,3,0.2897
+1,PyTorch,3,0.2908
+1,PyTorch,3,0.2866
+1,PyTorch,3,0.3035
+1,PyTorch,3,0.2927
+1,PyTorch,3,0.2747
+1,PyTorch,3,0.2892
+1,PyTorch,3,0.2823
+1,PyTorch,3,0.2902
+1,PyTorch,3,0.2956
+1,PyTorch,3,0.3126
+1,PyTorch,3,0.2964
+1,PyTorch,3,0.2922
+1,PyTorch,3,0.2921
+1,PyTorch,3,0.2875
+1,PyTorch,3,0.2978
+1,PyTorch,3,0.2872
+1,PyTorch,3,0.3157
+1,PyTorch,3,0.2857
+1,PyTorch,3,0.285
+1,PyTorch,3,0.4716
+1,PyTorch,3,0.3111
+1,PyTorch,3,0.369
+1,PyTorch,3,0.3057
+1,PyTorch,3,0.5292
+1,PyTorch,3,0.3298
+1,PyTorch,3,1.09
+1,PyTorch,3,0.4707
+1,PyTorch,3,0.324
+1,PyTorch,3,0.3022
+1,PyTorch,3,0.2924
+1,PyTorch,3,0.2918
+1,PyTorch,4,0.5643
+1,PyTorch,4,0.5788
+1,PyTorch,4,0.348
+1,PyTorch,4,0.2934
+1,PyTorch,4,0.3977
+1,PyTorch,4,0.2948
+1,PyTorch,4,0.2948
+1,PyTorch,4,0.3106
+1,PyTorch,4,0.2821
+1,PyTorch,4,0.2863
+1,PyTorch,4,0.312
+1,PyTorch,4,0.3066
+1,PyTorch,4,0.2901
+1,PyTorch,4,0.2905
+1,PyTorch,4,0.3062
+1,PyTorch,4,0.2834
+1,PyTorch,4,0.2931
+1,PyTorch,4,0.2914
+1,PyTorch,4,0.2863
+1,PyTorch,4,0.2844
+1,PyTorch,4,0.2897
+1,PyTorch,4,0.4978
+1,PyTorch,4,0.2967
+1,PyTorch,4,0.2939
+1,PyTorch,4,0.2843
+1,PyTorch,4,0.2825
+1,PyTorch,4,0.3153
+1,PyTorch,4,0.2978
+1,PyTorch,4,0.2868
+1,PyTorch,4,0.2858
+1,PyTorch,4,0.2958
+1,PyTorch,4,0.2939
+1,PyTorch,4,0.2831
+1,PyTorch,4,0.3064
+1,PyTorch,4,0.4464
+1,PyTorch,4,0.3479
+1,PyTorch,4,0.5245
+1,PyTorch,4,0.3258
+1,PyTorch,4,0.311
+1,PyTorch,4,0.2947
+1,PyTorch,4,0.3132
+1,PyTorch,4,0.2891
+1,PyTorch,4,0.2948
+1,PyTorch,4,0.295
+1,PyTorch,4,0.2831
+1,PyTorch,4,0.2952
+1,PyTorch,4,0.2856
+1,PyTorch,4,0.3041
+1,PyTorch,4,0.2909
+1,PyTorch,4,0.2852
+1,PyTorch,4,0.2818
+1,PyTorch,4,0.6384
+1,PyTorch,4,0.3109
+1,PyTorch,4,0.312
+1,PyTorch,4,0.3502
+1,PyTorch,4,0.2846
+1,PyTorch,4,0.3032
+1,PyTorch,4,0.3347
+1,PyTorch,4,0.2843
+1,PyTorch,4,0.3204
+1,PyTorch,4,0.3347
+1,PyTorch,4,0.2718
+1,PyTorch,4,0.3073
+1,PyTorch,4,0.2839
+1,PyTorch,4,0.3288
+1,PyTorch,4,0.3451
+1,PyTorch,4,0.2872
+1,PyTorch,4,0.4716
+1,PyTorch,4,0.3142
+1,PyTorch,4,0.3103
+1,PyTorch,4,0.3563
+1,PyTorch,4,0.2899
+1,PyTorch,4,0.3045
+1,PyTorch,4,0.2955
+1,PyTorch,4,0.3287
+1,PyTorch,4,0.2852
+1,PyTorch,4,0.3031
+1,PyTorch,4,0.3476
+1,PyTorch,4,0.3038
+1,PyTorch,4,0.2959
+1,PyTorch,4,0.3181
+1,PyTorch,4,0.3165
+1,PyTorch,4,0.3247
+1,PyTorch,4,0.321
+1,PyTorch,4,0.2972
+1,PyTorch,4,0.2902
+1,PyTorch,4,0.3488
+1,PyTorch,4,0.2917
+1,PyTorch,4,0.2965
+1,PyTorch,4,0.3156
+1,PyTorch,4,0.3032
+1,PyTorch,4,0.3299
+1,PyTorch,4,0.3427
+1,PyTorch,4,0.2982
+1,PyTorch,4,0.293
+1,PyTorch,4,0.2897
+1,PyTorch,4,0.3904
+1,PyTorch,4,0.3201
+1,PyTorch,4,0.572
+1,PyTorch,4,0.4438
+1,ONNX Runtime,4,0.3589
+1,ONNX Runtime,4,0.2138
+1,ONNX Runtime,4,0.1318
+1,ONNX Runtime,4,0.1224
+1,ONNX Runtime,4,0.1412
+1,ONNX Runtime,4,0.1344
+1,ONNX Runtime,4,0.1235
+1,ONNX Runtime,4,0.1308
+1,ONNX Runtime,4,0.1339
+1,ONNX Runtime,4,0.1221
+1,ONNX Runtime,4,0.1211
+1,ONNX Runtime,4,0.1194
+1,ONNX Runtime,4,0.1275
+1,ONNX Runtime,4,0.1266
+1,ONNX Runtime,4,0.1187
+1,ONNX Runtime,4,0.1187
+1,ONNX Runtime,4,0.1191
+1,ONNX Runtime,4,0.118
+1,ONNX Runtime,4,0.1178
+1,ONNX Runtime,4,0.1181
+1,ONNX Runtime,4,0.2352
+1,ONNX Runtime,4,0.155
+1,ONNX Runtime,4,0.1216
+1,ONNX Runtime,4,0.1092
+1,ONNX Runtime,4,0.1081
+1,ONNX Runtime,4,0.1056
+1,ONNX Runtime,4,0.105
+1,ONNX Runtime,4,0.106
+1,ONNX Runtime,4,0.1159
+1,ONNX Runtime,4,0.1054
+1,ONNX Runtime,4,0.105
+1,ONNX Runtime,4,0.1102
+1,ONNX Runtime,4,0.1142
+1,ONNX Runtime,4,0.1086
+1,ONNX Runtime,4,0.1056
+1,ONNX Runtime,4,0.1177
+1,ONNX Runtime,4,0.1101
+1,ONNX Runtime,4,0.1132
+1,ONNX Runtime,4,0.105
+1,ONNX Runtime,4,0.1051
+1,ONNX Runtime,4,0.1133
+1,ONNX Runtime,4,0.118
+1,ONNX Runtime,4,0.115
+1,ONNX Runtime,4,0.1164
+1,ONNX Runtime,4,0.1146
+1,ONNX Runtime,4,0.1143
+1,ONNX Runtime,4,0.1131
+1,ONNX Runtime,4,0.1051
+1,ONNX Runtime,4,0.1049
+1,ONNX Runtime,4,0.1051
+1,ONNX Runtime,4,0.1233
+1,ONNX Runtime,4,0.1219
+1,ONNX Runtime,4,0.1155
+1,ONNX Runtime,4,0.1159
+1,ONNX Runtime,4,0.1166
+1,ONNX Runtime,4,0.1168
+1,ONNX Runtime,4,0.118
+1,ONNX Runtime,4,0.1152
+1,ONNX Runtime,4,0.1162
+1,ONNX Runtime,4,0.118
+1,ONNX Runtime,4,0.1182
+1,ONNX Runtime,4,0.1163
+1,ONNX Runtime,4,0.1181
+1,ONNX Runtime,4,0.1161
+1,ONNX Runtime,4,0.1156
+1,ONNX Runtime,4,0.1187
+1,ONNX Runtime,4,0.1153
+1,ONNX Runtime,4,0.1249
+1,ONNX Runtime,4,0.1204
+1,ONNX Runtime,4,0.1158
+1,ONNX Runtime,4,0.1154
+1,ONNX Runtime,4,0.1154
+1,ONNX Runtime,4,0.1147
+1,ONNX Runtime,4,0.1152
+1,ONNX Runtime,4,0.1155
+1,ONNX Runtime,4,0.1159
+1,ONNX Runtime,4,0.1184
+1,ONNX Runtime,4,0.122
+1,ONNX Runtime,4,0.1246
+1,ONNX Runtime,4,0.125
+1,ONNX Runtime,4,0.1158
+1,ONNX Runtime,4,0.1148
+1,ONNX Runtime,4,0.1147
+1,ONNX Runtime,4,0.1157
+1,ONNX Runtime,4,0.1257
+1,ONNX Runtime,4,0.1211
+1,ONNX Runtime,4,0.1159
+1,ONNX Runtime,4,0.1157
+1,ONNX Runtime,4,0.1161
+1,ONNX Runtime,4,0.1155
+1,ONNX Runtime,4,0.1154
+1,ONNX Runtime,4,0.1157
+1,ONNX Runtime,4,0.1155
+1,ONNX Runtime,4,0.1157
+1,ONNX Runtime,4,0.1165
+1,ONNX Runtime,4,0.1158
+1,ONNX Runtime,4,0.1152
+1,ONNX Runtime,4,0.1151
+1,ONNX Runtime,4,0.1151
+1,ONNX Runtime,4,0.1156
+128,PyTorch,0,4.4474
+128,PyTorch,0,4.0708
+128,PyTorch,0,3.8536
+128,PyTorch,0,3.5259
+128,PyTorch,0,3.8573
+128,PyTorch,0,3.5616
+128,PyTorch,0,3.6783
+128,PyTorch,0,3.9651
+128,PyTorch,0,4.0213
+128,PyTorch,0,3.7616
+128,PyTorch,0,3.9747
+128,PyTorch,0,3.4899
+128,PyTorch,0,3.8257
+128,PyTorch,0,3.5528
+128,PyTorch,0,3.5518
+128,PyTorch,0,4.1624
+128,PyTorch,0,3.5299
+128,PyTorch,0,4.8155
+128,PyTorch,0,3.7657
+128,PyTorch,0,3.6717
+128,PyTorch,0,4.1449
+128,PyTorch,0,4.078
+128,PyTorch,0,3.6798
+128,PyTorch,0,3.6852
+128,PyTorch,0,4.2237
+128,PyTorch,0,4.8656
+128,PyTorch,0,3.4961
+128,PyTorch,0,3.5873
+128,PyTorch,0,4.0951
+128,PyTorch,0,3.5459
+128,PyTorch,0,3.8097
+128,PyTorch,0,3.5399
+128,PyTorch,0,3.5234
+128,PyTorch,0,4.0517
+128,PyTorch,0,3.4895
+128,PyTorch,0,3.7113
+128,PyTorch,0,3.6837
+128,PyTorch,0,3.8706
+128,PyTorch,0,3.8766
+128,PyTorch,0,3.4936
+128,PyTorch,0,3.5998
+128,PyTorch,0,4.6167
+128,PyTorch,0,3.6656
+128,PyTorch,0,3.8635
+128,PyTorch,0,3.9622
+128,PyTorch,0,3.8901
+128,PyTorch,0,4.463
+128,PyTorch,0,3.8715
+128,PyTorch,0,3.6484
+128,PyTorch,0,4.0972
+128,PyTorch,0,3.5749
+128,PyTorch,0,3.9806
+128,PyTorch,0,3.7928
+128,PyTorch,0,3.6031
+128,PyTorch,0,3.8838
+128,PyTorch,0,3.591
+128,PyTorch,0,3.8012
+128,PyTorch,0,3.618
+128,PyTorch,0,3.6766
+128,PyTorch,0,3.7796
+128,PyTorch,0,3.645
+128,PyTorch,0,3.9306
+128,PyTorch,0,3.9633
+128,PyTorch,0,3.4925
+128,PyTorch,0,3.8624
+128,PyTorch,0,3.5212
+128,PyTorch,0,4.1841
+128,PyTorch,0,3.9108
+128,PyTorch,0,3.53
+128,PyTorch,0,3.7393
+128,PyTorch,0,4.1148
+128,PyTorch,0,3.5273
+128,PyTorch,0,3.8949
+128,PyTorch,0,4.2441
+128,PyTorch,0,3.8357
+128,PyTorch,0,3.9046
+128,PyTorch,0,3.6043
+128,PyTorch,0,3.6257
+128,PyTorch,0,3.6678
+128,PyTorch,0,3.8335
+128,PyTorch,0,4.1902
+128,PyTorch,0,3.7033
+128,PyTorch,0,3.5745
+128,PyTorch,0,4.0464
+128,PyTorch,0,3.5621
+128,PyTorch,0,3.5428
+128,PyTorch,0,3.6434
+128,PyTorch,0,3.6744
+128,PyTorch,0,3.8452
+128,PyTorch,0,4.1817
+128,PyTorch,0,3.68
+128,PyTorch,0,3.9185
+128,PyTorch,0,3.6706
+128,PyTorch,0,4.0719
+128,PyTorch,0,3.5937
+128,PyTorch,0,4.1462
+128,PyTorch,0,4.1978
+128,PyTorch,0,3.4477
+128,PyTorch,0,3.5766
+128,PyTorch,0,4.3144
+128,ONNX Runtime,0,1.4697
+128,ONNX Runtime,0,1.2944
+128,ONNX Runtime,0,1.2224
+128,ONNX Runtime,0,1.2729
+128,ONNX Runtime,0,1.2374
+128,ONNX Runtime,0,1.2457
+128,ONNX Runtime,0,1.2531
+128,ONNX Runtime,0,1.2373
+128,ONNX Runtime,0,1.2378
+128,ONNX Runtime,0,1.2353
+128,ONNX Runtime,0,1.2481
+128,ONNX Runtime,0,1.236
+128,ONNX Runtime,0,1.2631
+128,ONNX Runtime,0,1.2475
+128,ONNX Runtime,0,1.2345
+128,ONNX Runtime,0,1.3246
+128,ONNX Runtime,0,1.2857
+128,ONNX Runtime,0,1.2437
+128,ONNX Runtime,0,1.2489
+128,ONNX Runtime,0,1.2197
+128,ONNX Runtime,0,1.2636
+128,ONNX Runtime,0,1.2313
+128,ONNX Runtime,0,1.2414
+128,ONNX Runtime,0,1.233
+128,ONNX Runtime,0,1.238
+128,ONNX Runtime,0,1.2355
+128,ONNX Runtime,0,1.2477
+128,ONNX Runtime,0,1.2697
+128,ONNX Runtime,0,1.3415
+128,ONNX Runtime,0,1.2788
+128,ONNX Runtime,0,1.2673
+128,ONNX Runtime,0,1.269
+128,ONNX Runtime,0,1.2568
+128,ONNX Runtime,0,1.2589
+128,ONNX Runtime,0,1.2781
+128,ONNX Runtime,0,1.4103
+128,ONNX Runtime,0,1.332
+128,ONNX Runtime,0,1.3334
+128,ONNX Runtime,0,1.3108
+128,ONNX Runtime,0,1.3081
+128,ONNX Runtime,0,1.365
+128,ONNX Runtime,0,1.3059
+128,ONNX Runtime,0,1.2928
+128,ONNX Runtime,0,1.3165
+128,ONNX Runtime,0,1.2869
+128,ONNX Runtime,0,1.2695
+128,ONNX Runtime,0,1.262
+128,ONNX Runtime,0,1.2639
+128,ONNX Runtime,0,1.2435
+128,ONNX Runtime,0,1.2408
+128,ONNX Runtime,0,1.2451
+128,ONNX Runtime,0,1.2508
+128,ONNX Runtime,0,1.289
+128,ONNX Runtime,0,1.3165
+128,ONNX Runtime,0,1.2956
+128,ONNX Runtime,0,1.4735
+128,ONNX Runtime,0,1.2795
+128,ONNX Runtime,0,1.2627
+128,ONNX Runtime,0,1.2575
+128,ONNX Runtime,0,1.2758
+128,ONNX Runtime,0,1.4898
+128,ONNX Runtime,0,1.2604
+128,ONNX Runtime,0,1.2672
+128,ONNX Runtime,0,1.3435
+128,ONNX Runtime,0,1.4459
+128,ONNX Runtime,0,1.3189
+128,ONNX Runtime,0,1.3479
+128,ONNX Runtime,0,1.3353
+128,ONNX Runtime,0,1.306
+128,ONNX Runtime,0,1.3118
+128,ONNX Runtime,0,1.2406
+128,ONNX Runtime,0,1.2246
+128,ONNX Runtime,0,1.2411
+128,ONNX Runtime,0,1.1718
+128,ONNX Runtime,0,1.2387
+128,ONNX Runtime,0,1.2405
+128,ONNX Runtime,0,1.3088
+128,ONNX Runtime,0,1.3219
+128,ONNX Runtime,0,1.3012
+128,ONNX Runtime,0,1.311
+128,ONNX Runtime,0,1.3182
+128,ONNX Runtime,0,1.3016
+128,ONNX Runtime,0,1.3054
+128,ONNX Runtime,0,1.3146
+128,ONNX Runtime,0,1.2999
+128,ONNX Runtime,0,1.2957
+128,ONNX Runtime,0,1.3055
+128,ONNX Runtime,0,1.2999
+128,ONNX Runtime,0,1.2912
+128,ONNX Runtime,0,1.397
+128,ONNX Runtime,0,1.3124
+128,ONNX Runtime,0,1.2692
+128,ONNX Runtime,0,1.2737
+128,ONNX Runtime,0,1.2511
+128,ONNX Runtime,0,1.2593
+128,ONNX Runtime,0,1.2369
+128,ONNX Runtime,0,1.2334
+128,ONNX Runtime,0,1.2465
+128,ONNX Runtime,0,1.2428
+128,ONNX Runtime,0,1.331
+128,ONNX Runtime,1,1.4735
+128,ONNX Runtime,1,1.2961
+128,ONNX Runtime,1,1.2502
+128,ONNX Runtime,1,1.2578
+128,ONNX Runtime,1,1.2402
+128,ONNX Runtime,1,1.2915
+128,ONNX Runtime,1,1.2562
+128,ONNX Runtime,1,1.2816
+128,ONNX Runtime,1,1.2689
+128,ONNX Runtime,1,1.25
+128,ONNX Runtime,1,1.2365
+128,ONNX Runtime,1,1.2305
+128,ONNX Runtime,1,1.2327
+128,ONNX Runtime,1,1.2499
+128,ONNX Runtime,1,1.2334
+128,ONNX Runtime,1,1.2272
+128,ONNX Runtime,1,1.2307
+128,ONNX Runtime,1,1.2331
+128,ONNX Runtime,1,1.2397
+128,ONNX Runtime,1,1.2458
+128,ONNX Runtime,1,1.296
+128,ONNX Runtime,1,1.283
+128,ONNX Runtime,1,1.2775
+128,ONNX Runtime,1,1.2839
+128,ONNX Runtime,1,1.2789
+128,ONNX Runtime,1,1.2761
+128,ONNX Runtime,1,1.2609
+128,ONNX Runtime,1,1.2799
+128,ONNX Runtime,1,1.2755
+128,ONNX Runtime,1,1.263
+128,ONNX Runtime,1,1.2658
+128,ONNX Runtime,1,1.2696
+128,ONNX Runtime,1,1.265
+128,ONNX Runtime,1,1.273
+128,ONNX Runtime,1,1.2766
+128,ONNX Runtime,1,1.3239
+128,ONNX Runtime,1,1.3497
+128,ONNX Runtime,1,1.3405
+128,ONNX Runtime,1,1.3104
+128,ONNX Runtime,1,1.3207
+128,ONNX Runtime,1,1.3126
+128,ONNX Runtime,1,1.3083
+128,ONNX Runtime,1,1.3264
+128,ONNX Runtime,1,1.3354
+128,ONNX Runtime,1,1.3514
+128,ONNX Runtime,1,1.3456
+128,ONNX Runtime,1,1.324
+128,ONNX Runtime,1,1.3147
+128,ONNX Runtime,1,1.3251
+128,ONNX Runtime,1,1.3072
+128,ONNX Runtime,1,1.2718
+128,ONNX Runtime,1,1.2558
+128,ONNX Runtime,1,1.3387
+128,ONNX Runtime,1,1.3206
+128,ONNX Runtime,1,1.3125
+128,ONNX Runtime,1,1.3087
+128,ONNX Runtime,1,1.2876
+128,ONNX Runtime,1,1.281
+128,ONNX Runtime,1,1.2163
+128,ONNX Runtime,1,1.2212
+128,ONNX Runtime,1,1.2538
+128,ONNX Runtime,1,1.2432
+128,ONNX Runtime,1,1.3206
+128,ONNX Runtime,1,1.2572
+128,ONNX Runtime,1,1.279
+128,ONNX Runtime,1,1.2634
+128,ONNX Runtime,1,1.2516
+128,ONNX Runtime,1,1.2207
+128,ONNX Runtime,1,1.2883
+128,ONNX Runtime,1,1.2741
+128,ONNX Runtime,1,1.275
+128,ONNX Runtime,1,1.2481
+128,ONNX Runtime,1,1.2378
+128,ONNX Runtime,1,1.2338
+128,ONNX Runtime,1,1.2496
+128,ONNX Runtime,1,1.2385
+128,ONNX Runtime,1,1.2533
+128,ONNX Runtime,1,1.2584
+128,ONNX Runtime,1,1.2606
+128,ONNX Runtime,1,1.2427
+128,ONNX Runtime,1,1.2356
+128,ONNX Runtime,1,1.2669
+128,ONNX Runtime,1,1.3018
+128,ONNX Runtime,1,1.2689
+128,ONNX Runtime,1,1.3742
+128,ONNX Runtime,1,1.3387
+128,ONNX Runtime,1,1.3169
+128,ONNX Runtime,1,1.3038
+128,ONNX Runtime,1,1.3053
+128,ONNX Runtime,1,1.3096
+128,ONNX Runtime,1,1.3152
+128,ONNX Runtime,1,1.3237
+128,ONNX Runtime,1,1.3107
+128,ONNX Runtime,1,1.3162
+128,ONNX Runtime,1,1.277
+128,ONNX Runtime,1,1.2502
+128,ONNX Runtime,1,1.2456
+128,ONNX Runtime,1,1.296
+128,ONNX Runtime,1,1.2404
+128,ONNX Runtime,1,1.2564
+128,PyTorch,1,3.7744
+128,PyTorch,1,3.986
+128,PyTorch,1,3.9085
+128,PyTorch,1,3.9859
+128,PyTorch,1,3.646
+128,PyTorch,1,3.93
+128,PyTorch,1,3.6809
+128,PyTorch,1,3.877
+128,PyTorch,1,3.7798
+128,PyTorch,1,3.5553
+128,PyTorch,1,3.895
+128,PyTorch,1,3.6455
+128,PyTorch,1,3.6285
+128,PyTorch,1,4.6318
+128,PyTorch,1,3.6615
+128,PyTorch,1,3.8867
+128,PyTorch,1,3.4616
+128,PyTorch,1,3.8803
+128,PyTorch,1,3.7865
+128,PyTorch,1,3.578
+128,PyTorch,1,3.8121
+128,PyTorch,1,3.6088
+128,PyTorch,1,3.9641
+128,PyTorch,1,4.0813
+128,PyTorch,1,5.1419
+128,PyTorch,1,4.6847
+128,PyTorch,1,4.9457
+128,PyTorch,1,3.7828
+128,PyTorch,1,3.7607
+128,PyTorch,1,3.5686
+128,PyTorch,1,4.3267
+128,PyTorch,1,3.9991
+128,PyTorch,1,3.9783
+128,PyTorch,1,3.5828
+128,PyTorch,1,3.5681
+128,PyTorch,1,3.9551
+128,PyTorch,1,3.6353
+128,PyTorch,1,3.5729
+128,PyTorch,1,3.8731
+128,PyTorch,1,3.7644
+128,PyTorch,1,3.9618
+128,PyTorch,1,3.6894
+128,PyTorch,1,3.5457
+128,PyTorch,1,3.5803
+128,PyTorch,1,3.8484
+128,PyTorch,1,3.4587
+128,PyTorch,1,4.2416
+128,PyTorch,1,3.4966
+128,PyTorch,1,3.7214
+128,PyTorch,1,3.9254
+128,PyTorch,1,3.4842
+128,PyTorch,1,3.7012
+128,PyTorch,1,3.8138
+128,PyTorch,1,3.7505
+128,PyTorch,1,4.1332
+128,PyTorch,1,3.8824
+128,PyTorch,1,3.7359
+128,PyTorch,1,4.3838
+128,PyTorch,1,3.847
+128,PyTorch,1,4.0157
+128,PyTorch,1,3.857
+128,PyTorch,1,4.474
+128,PyTorch,1,3.7865
+128,PyTorch,1,3.8231
+128,PyTorch,1,3.9502
+128,PyTorch,1,3.5756
+128,PyTorch,1,3.6023
+128,PyTorch,1,4.2154
+128,PyTorch,1,3.7484
+128,PyTorch,1,3.9466
+128,PyTorch,1,3.8196
+128,PyTorch,1,3.6704
+128,PyTorch,1,4.1243
+128,PyTorch,1,3.5872
+128,PyTorch,1,3.5493
+128,PyTorch,1,3.6766
+128,PyTorch,1,3.8134
+128,PyTorch,1,3.9795
+128,PyTorch,1,4.1918
+128,PyTorch,1,3.4819
+128,PyTorch,1,3.9416
+128,PyTorch,1,4.3481
+128,PyTorch,1,3.7823
+128,PyTorch,1,3.6851
+128,PyTorch,1,3.4194
+128,PyTorch,1,3.8967
+128,PyTorch,1,4.0217
+128,PyTorch,1,3.4025
+128,PyTorch,1,3.6067
+128,PyTorch,1,3.6537
+128,PyTorch,1,3.855
+128,PyTorch,1,3.5208
+128,PyTorch,1,3.6952
+128,PyTorch,1,3.927
+128,PyTorch,1,3.5415
+128,PyTorch,1,3.7391
+128,PyTorch,1,3.9731
+128,PyTorch,1,3.6496
+128,PyTorch,1,3.6854
+128,PyTorch,1,3.53
+128,PyTorch,2,3.7353
+128,PyTorch,2,4.0372
+128,PyTorch,2,3.5464
+128,PyTorch,2,3.4862
+128,PyTorch,2,3.7897
+128,PyTorch,2,5.2807
+128,PyTorch,2,3.8086
+128,PyTorch,2,3.6026
+128,PyTorch,2,3.8292
+128,PyTorch,2,3.6672
+128,PyTorch,2,3.5246
+128,PyTorch,2,3.8441
+128,PyTorch,2,3.6369
+128,PyTorch,2,3.7289
+128,PyTorch,2,4.2675
+128,PyTorch,2,3.5996
+128,PyTorch,2,3.4827
+128,PyTorch,2,4.3796
+128,PyTorch,2,3.5198
+128,PyTorch,2,4.2296
+128,PyTorch,2,3.5093
+128,PyTorch,2,3.7916
+128,PyTorch,2,3.9589
+128,PyTorch,2,3.5479
+128,PyTorch,2,3.558
+128,PyTorch,2,3.7462
+128,PyTorch,2,3.5454
+128,PyTorch,2,3.7868
+128,PyTorch,2,3.8807
+128,PyTorch,2,3.6784
+128,PyTorch,2,5.077
+128,PyTorch,2,5.0231
+128,PyTorch,2,4.3421
+128,PyTorch,2,3.7993
+128,PyTorch,2,3.9177
+128,PyTorch,2,3.8508
+128,PyTorch,2,4.0596
+128,PyTorch,2,4.1883
+128,PyTorch,2,3.6315
+128,PyTorch,2,3.5158
+128,PyTorch,2,3.6638
+128,PyTorch,2,4.1223
+128,PyTorch,2,4.1333
+128,PyTorch,2,3.6099
+128,PyTorch,2,3.6007
+128,PyTorch,2,4.3533
+128,PyTorch,2,3.5064
+128,PyTorch,2,3.9208
+128,PyTorch,2,3.6019
+128,PyTorch,2,3.5127
+128,PyTorch,2,4.5586
+128,PyTorch,2,3.581
+128,PyTorch,2,3.7314
+128,PyTorch,2,3.5443
+128,PyTorch,2,4.1934
+128,PyTorch,2,4.5428
+128,PyTorch,2,4.2368
+128,PyTorch,2,3.4846
+128,PyTorch,2,3.7256
+128,PyTorch,2,3.6416
+128,PyTorch,2,4.146
+128,PyTorch,2,4.1211
+128,PyTorch,2,4.5527
+128,PyTorch,2,3.6952
+128,PyTorch,2,3.8892
+128,PyTorch,2,4.2659
+128,PyTorch,2,3.8901
+128,PyTorch,2,3.6981
+128,PyTorch,2,3.9048
+128,PyTorch,2,3.7186
+128,PyTorch,2,3.7701
+128,PyTorch,2,3.5508
+128,PyTorch,2,3.6811
+128,PyTorch,2,4.4951
+128,PyTorch,2,3.9923
+128,PyTorch,2,3.9186
+128,PyTorch,2,3.5251
+128,PyTorch,2,3.7762
+128,PyTorch,2,3.9916
+128,PyTorch,2,3.6274
+128,PyTorch,2,3.6168
+128,PyTorch,2,3.666
+128,PyTorch,2,4.3886
+128,PyTorch,2,4.0863
+128,PyTorch,2,3.5689
+128,PyTorch,2,3.6183
+128,PyTorch,2,4.6085
+128,PyTorch,2,5.5994
+128,PyTorch,2,3.939
+128,PyTorch,2,3.5108
+128,PyTorch,2,4.7259
+128,PyTorch,2,3.5635
+128,PyTorch,2,3.5214
+128,PyTorch,2,3.9738
+128,PyTorch,2,4.0212
+128,PyTorch,2,3.7575
+128,PyTorch,2,3.576
+128,PyTorch,2,3.472
+128,PyTorch,2,4.0776
+128,PyTorch,2,4.6966
+128,ONNX Runtime,2,14.7612
+128,ONNX Runtime,2,1.3575
+128,ONNX Runtime,2,1.3135
+128,ONNX Runtime,2,1.2796
+128,ONNX Runtime,2,1.3391
+128,ONNX Runtime,2,1.3458
+128,ONNX Runtime,2,1.3214
+128,ONNX Runtime,2,1.3673
+128,ONNX Runtime,2,1.3488
+128,ONNX Runtime,2,1.3279
+128,ONNX Runtime,2,1.3457
+128,ONNX Runtime,2,1.32
+128,ONNX Runtime,2,1.3429
+128,ONNX Runtime,2,1.3196
+128,ONNX Runtime,2,1.4443
+128,ONNX Runtime,2,1.3007
+128,ONNX Runtime,2,1.3175
+128,ONNX Runtime,2,1.3048
+128,ONNX Runtime,2,1.2867
+128,ONNX Runtime,2,1.3506
+128,ONNX Runtime,2,1.3338
+128,ONNX Runtime,2,1.3247
+128,ONNX Runtime,2,1.3251
+128,ONNX Runtime,2,1.3089
+128,ONNX Runtime,2,1.4828
+128,ONNX Runtime,2,1.4354
+128,ONNX Runtime,2,1.4027
+128,ONNX Runtime,2,1.3546
+128,ONNX Runtime,2,1.3313
+128,ONNX Runtime,2,1.33
+128,ONNX Runtime,2,1.3109
+128,ONNX Runtime,2,1.365
+128,ONNX Runtime,2,1.3469
+128,ONNX Runtime,2,1.3152
+128,ONNX Runtime,2,1.3141
+128,ONNX Runtime,2,1.3106
+128,ONNX Runtime,2,1.2865
+128,ONNX Runtime,2,1.2667
+128,ONNX Runtime,2,1.3113
+128,ONNX Runtime,2,1.281
+128,ONNX Runtime,2,1.2788
+128,ONNX Runtime,2,1.3099
+128,ONNX Runtime,2,1.2896
+128,ONNX Runtime,2,1.3217
+128,ONNX Runtime,2,1.3356
+128,ONNX Runtime,2,1.3174
+128,ONNX Runtime,2,1.303
+128,ONNX Runtime,2,1.316
+128,ONNX Runtime,2,1.2744
+128,ONNX Runtime,2,1.2808
+128,ONNX Runtime,2,1.2683
+128,ONNX Runtime,2,1.2555
+128,ONNX Runtime,2,1.2555
+128,ONNX Runtime,2,1.2534
+128,ONNX Runtime,2,1.2642
+128,ONNX Runtime,2,1.2411
+128,ONNX Runtime,2,1.4696
+128,ONNX Runtime,2,1.3167
+128,ONNX Runtime,2,1.2782
+128,ONNX Runtime,2,1.2395
+128,ONNX Runtime,2,1.2358
+128,ONNX Runtime,2,1.2386
+128,ONNX Runtime,2,1.2576
+128,ONNX Runtime,2,1.2715
+128,ONNX Runtime,2,1.2871
+128,ONNX Runtime,2,1.293
+128,ONNX Runtime,2,1.2387
+128,ONNX Runtime,2,1.2344
+128,ONNX Runtime,2,1.3179
+128,ONNX Runtime,2,1.2708
+128,ONNX Runtime,2,1.2482
+128,ONNX Runtime,2,1.2638
+128,ONNX Runtime,2,1.286
+128,ONNX Runtime,2,1.2303
+128,ONNX Runtime,2,1.2561
+128,ONNX Runtime,2,1.2705
+128,ONNX Runtime,2,1.2564
+128,ONNX Runtime,2,1.2585
+128,ONNX Runtime,2,1.263
+128,ONNX Runtime,2,1.2329
+128,ONNX Runtime,2,1.3741
+128,ONNX Runtime,2,1.3646
+128,ONNX Runtime,2,1.352
+128,ONNX Runtime,2,1.3311
+128,ONNX Runtime,2,1.3355
+128,ONNX Runtime,2,1.3312
+128,ONNX Runtime,2,1.3292
+128,ONNX Runtime,2,1.3805
+128,ONNX Runtime,2,1.28
+128,ONNX Runtime,2,1.1813
+128,ONNX Runtime,2,1.1265
+128,ONNX Runtime,2,1.2202
+128,ONNX Runtime,2,1.2334
+128,ONNX Runtime,2,1.309
+128,ONNX Runtime,2,1.3293
+128,ONNX Runtime,2,1.3058
+128,ONNX Runtime,2,1.278
+128,ONNX Runtime,2,1.2751
+128,ONNX Runtime,2,1.2861
+128,ONNX Runtime,2,1.2775
+128,ONNX Runtime,3,1.3979
+128,ONNX Runtime,3,1.2339
+128,ONNX Runtime,3,1.181
+128,ONNX Runtime,3,1.1762
+128,ONNX Runtime,3,1.1627
+128,ONNX Runtime,3,1.1812
+128,ONNX Runtime,3,1.1736
+128,ONNX Runtime,3,1.1764
+128,ONNX Runtime,3,1.2307
+128,ONNX Runtime,3,1.2992
+128,ONNX Runtime,3,1.2377
+128,ONNX Runtime,3,1.3515
+128,ONNX Runtime,3,1.284
+128,ONNX Runtime,3,1.259
+128,ONNX Runtime,3,1.2474
+128,ONNX Runtime,3,1.2633
+128,ONNX Runtime,3,1.269
+128,ONNX Runtime,3,1.2581
+128,ONNX Runtime,3,1.2553
+128,ONNX Runtime,3,1.2504
+128,ONNX Runtime,3,1.2594
+128,ONNX Runtime,3,1.2653
+128,ONNX Runtime,3,1.3017
+128,ONNX Runtime,3,1.2753
+128,ONNX Runtime,3,1.2657
+128,ONNX Runtime,3,1.3583
+128,ONNX Runtime,3,1.2897
+128,ONNX Runtime,3,1.2757
+128,ONNX Runtime,3,1.2814
+128,ONNX Runtime,3,1.2818
+128,ONNX Runtime,3,1.2864
+128,ONNX Runtime,3,1.3331
+128,ONNX Runtime,3,1.3046
+128,ONNX Runtime,3,1.2794
+128,ONNX Runtime,3,1.3698
+128,ONNX Runtime,3,1.3003
+128,ONNX Runtime,3,1.3193
+128,ONNX Runtime,3,1.2769
+128,ONNX Runtime,3,1.2963
+128,ONNX Runtime,3,1.289
+128,ONNX Runtime,3,1.2719
+128,ONNX Runtime,3,1.2557
+128,ONNX Runtime,3,1.2451
+128,ONNX Runtime,3,1.1372
+128,ONNX Runtime,3,1.1437
+128,ONNX Runtime,3,1.118
+128,ONNX Runtime,3,1.2468
+128,ONNX Runtime,3,1.2706
+128,ONNX Runtime,3,1.2732
+128,ONNX Runtime,3,1.2691
+128,ONNX Runtime,3,1.2637
+128,ONNX Runtime,3,1.2669
+128,ONNX Runtime,3,1.271
+128,ONNX Runtime,3,1.2859
+128,ONNX Runtime,3,1.2718
+128,ONNX Runtime,3,1.2842
+128,ONNX Runtime,3,1.2702
+128,ONNX Runtime,3,1.2741
+128,ONNX Runtime,3,1.2801
+128,ONNX Runtime,3,1.2655
+128,ONNX Runtime,3,1.2312
+128,ONNX Runtime,3,1.2644
+128,ONNX Runtime,3,1.2308
+128,ONNX Runtime,3,1.2389
+128,ONNX Runtime,3,1.2587
+128,ONNX Runtime,3,1.2526
+128,ONNX Runtime,3,1.225
+128,ONNX Runtime,3,1.227
+128,ONNX Runtime,3,1.2851
+128,ONNX Runtime,3,1.2979
+128,ONNX Runtime,3,1.2762
+128,ONNX Runtime,3,1.3872
+128,ONNX Runtime,3,1.3048
+128,ONNX Runtime,3,1.2885
+128,ONNX Runtime,3,1.29
+128,ONNX Runtime,3,1.2815
+128,ONNX Runtime,3,1.3344
+128,ONNX Runtime,3,1.3254
+128,ONNX Runtime,3,1.2039
+128,ONNX Runtime,3,1.181
+128,ONNX Runtime,3,1.1836
+128,ONNX Runtime,3,1.2455
+128,ONNX Runtime,3,1.2696
+128,ONNX Runtime,3,1.3187
+128,ONNX Runtime,3,1.2987
+128,ONNX Runtime,3,1.2754
+128,ONNX Runtime,3,1.2756
+128,ONNX Runtime,3,1.2839
+128,ONNX Runtime,3,1.2831
+128,ONNX Runtime,3,1.276
+128,ONNX Runtime,3,1.2785
+128,ONNX Runtime,3,1.2792
+128,ONNX Runtime,3,1.2504
+128,ONNX Runtime,3,1.2497
+128,ONNX Runtime,3,1.2549
+128,ONNX Runtime,3,1.3046
+128,ONNX Runtime,3,1.3091
+128,ONNX Runtime,3,1.2882
+128,ONNX Runtime,3,1.2564
+128,ONNX Runtime,3,1.2511
+128,PyTorch,3,3.9679
+128,PyTorch,3,3.5395
+128,PyTorch,3,4.0246
+128,PyTorch,3,3.5446
+128,PyTorch,3,4.006
+128,PyTorch,3,3.5955
+128,PyTorch,3,3.6054
+128,PyTorch,3,3.9003
+128,PyTorch,3,3.5791
+128,PyTorch,3,3.8536
+128,PyTorch,3,4.4298
+128,PyTorch,3,3.609
+128,PyTorch,3,3.959
+128,PyTorch,3,3.5678
+128,PyTorch,3,4.7246
+128,PyTorch,3,3.8755
+128,PyTorch,3,3.523
+128,PyTorch,3,3.9049
+128,PyTorch,3,3.8553
+128,PyTorch,3,3.4484
+128,PyTorch,3,3.8847
+128,PyTorch,3,4.5993
+128,PyTorch,3,5.1133
+128,PyTorch,3,3.5198
+128,PyTorch,3,3.573
+128,PyTorch,3,4.2489
+128,PyTorch,3,3.5368
+128,PyTorch,3,4.2814
+128,PyTorch,3,3.5673
+128,PyTorch,3,3.5116
+128,PyTorch,3,3.8234
+128,PyTorch,3,3.5739
+128,PyTorch,3,3.4935
+128,PyTorch,3,4.1431
+128,PyTorch,3,3.5146
+128,PyTorch,3,3.6832
+128,PyTorch,3,4.2154
+128,PyTorch,3,3.7593
+128,PyTorch,3,4.0928
+128,PyTorch,3,3.6464
+128,PyTorch,3,3.7757
+128,PyTorch,3,4.7614
+128,PyTorch,3,3.6997
+128,PyTorch,3,4.7001
+128,PyTorch,3,3.7057
+128,PyTorch,3,4.2372
+128,PyTorch,3,3.8074
+128,PyTorch,3,3.5039
+128,PyTorch,3,4.0033
+128,PyTorch,3,4.3216
+128,PyTorch,3,3.7536
+128,PyTorch,3,3.5806
+128,PyTorch,3,3.5303
+128,PyTorch,3,3.8705
+128,PyTorch,3,3.549
+128,PyTorch,3,3.6188
+128,PyTorch,3,3.7131
+128,PyTorch,3,3.746
+128,PyTorch,3,4.2745
+128,PyTorch,3,3.7284
+128,PyTorch,3,3.515
+128,PyTorch,3,3.7107
+128,PyTorch,3,3.9768
+128,PyTorch,3,5.8519
+128,PyTorch,3,4.3351
+128,PyTorch,3,4.5035
+128,PyTorch,3,3.5669
+128,PyTorch,3,4.551
+128,PyTorch,3,3.905
+128,PyTorch,3,3.7607
+128,PyTorch,3,3.5077
+128,PyTorch,3,4.053
+128,PyTorch,3,4.1174
+128,PyTorch,3,4.9937
+128,PyTorch,3,3.6849
+128,PyTorch,3,3.8882
+128,PyTorch,3,3.6195
+128,PyTorch,3,3.7834
+128,PyTorch,3,3.8084
+128,PyTorch,3,3.5214
+128,PyTorch,3,3.7063
+128,PyTorch,3,4.0227
+128,PyTorch,3,3.5905
+128,PyTorch,3,3.683
+128,PyTorch,3,3.5466
+128,PyTorch,3,3.5131
+128,PyTorch,3,3.8358
+128,PyTorch,3,3.5468
+128,PyTorch,3,3.6643
+128,PyTorch,3,3.8527
+128,PyTorch,3,4.23
+128,PyTorch,3,4.0857
+128,PyTorch,3,3.8669
+128,PyTorch,3,3.6733
+128,PyTorch,3,4.3477
+128,PyTorch,3,3.6202
+128,PyTorch,3,3.6021
+128,PyTorch,3,3.9805
+128,PyTorch,3,3.8167
+128,PyTorch,3,3.7407
+128,PyTorch,4,4.2431
+128,PyTorch,4,3.5475
+128,PyTorch,4,3.5747
+128,PyTorch,4,4.2854
+128,PyTorch,4,3.4352
+128,PyTorch,4,3.4218
+128,PyTorch,4,3.7311
+128,PyTorch,4,3.7117
+128,PyTorch,4,3.9836
+128,PyTorch,4,3.6297
+128,PyTorch,4,3.5449
+128,PyTorch,4,4.3803
+128,PyTorch,4,3.8077
+128,PyTorch,4,3.7286
+128,PyTorch,4,3.6085
+128,PyTorch,4,4.8862
+128,PyTorch,4,3.8222
+128,PyTorch,4,3.5585
+128,PyTorch,4,3.5827
+128,PyTorch,4,3.9018
+128,PyTorch,4,3.684
+128,PyTorch,4,3.8554
+128,PyTorch,4,3.6122
+128,PyTorch,4,3.6227
+128,PyTorch,4,3.9952
+128,PyTorch,4,3.6689
+128,PyTorch,4,3.4568
+128,PyTorch,4,3.551
+128,PyTorch,4,3.7009
+128,PyTorch,4,3.8073
+128,PyTorch,4,3.8729
+128,PyTorch,4,3.6216
+128,PyTorch,4,4.1349
+128,PyTorch,4,3.6255
+128,PyTorch,4,3.4539
+128,PyTorch,4,4.184
+128,PyTorch,4,3.6169
+128,PyTorch,4,4.2241
+128,PyTorch,4,3.5137
+128,PyTorch,4,3.6476
+128,PyTorch,4,4.0824
+128,PyTorch,4,7.84
+128,PyTorch,4,6.02
+128,PyTorch,4,6.7929
+128,PyTorch,4,6.2255
+128,PyTorch,4,5.383
+128,PyTorch,4,6.2426
+128,PyTorch,4,6.0249
+128,PyTorch,4,6.6324
+128,PyTorch,4,5.6087
+128,PyTorch,4,5.6018
+128,PyTorch,4,5.8473
+128,PyTorch,4,12.3445
+128,PyTorch,4,5.6448
+128,PyTorch,4,6.8287
+128,PyTorch,4,5.5904
+128,PyTorch,4,6.6234
+128,PyTorch,4,5.4896
+128,PyTorch,4,3.8114
+128,PyTorch,4,3.893
+128,PyTorch,4,3.9177
+128,PyTorch,4,3.766
+128,PyTorch,4,4.0202
+128,PyTorch,4,3.644
+128,PyTorch,4,3.8202
+128,PyTorch,4,4.1392
+128,PyTorch,4,4.0522
+128,PyTorch,4,4.3026
+128,PyTorch,4,3.5133
+128,PyTorch,4,4.4748
+128,PyTorch,4,3.6422
+128,PyTorch,4,3.6804
+128,PyTorch,4,3.8335
+128,PyTorch,4,3.8163
+128,PyTorch,4,3.6406
+128,PyTorch,4,3.6873
+128,PyTorch,4,3.4796
+128,PyTorch,4,4.1127
+128,PyTorch,4,4.2063
+128,PyTorch,4,3.7436
+128,PyTorch,4,4.1529
+128,PyTorch,4,4.0233
+128,PyTorch,4,5.3895
+128,PyTorch,4,4.9152
+128,PyTorch,4,5.4394
+128,PyTorch,4,4.3953
+128,PyTorch,4,4.0721
+128,PyTorch,4,3.5633
+128,PyTorch,4,3.762
+128,PyTorch,4,4.0203
+128,PyTorch,4,3.9044
+128,PyTorch,4,3.6068
+128,PyTorch,4,3.5773
+128,PyTorch,4,3.6725
+128,PyTorch,4,3.9038
+128,PyTorch,4,3.4833
+128,PyTorch,4,3.6289
+128,PyTorch,4,5.1736
+128,PyTorch,4,5.6508
+128,PyTorch,4,5.233
+128,ONNX Runtime,4,8.3286
+128,ONNX Runtime,4,1.299
+128,ONNX Runtime,4,1.3306
+128,ONNX Runtime,4,1.2568
+128,ONNX Runtime,4,1.3909
+128,ONNX Runtime,4,1.3396
+128,ONNX Runtime,4,1.3167
+128,ONNX Runtime,4,1.345
+128,ONNX Runtime,4,1.3312
+128,ONNX Runtime,4,1.2759
+128,ONNX Runtime,4,1.3398
+128,ONNX Runtime,4,1.1285
+128,ONNX Runtime,4,1.1064
+128,ONNX Runtime,4,1.1091
+128,ONNX Runtime,4,1.0998
+128,ONNX Runtime,4,1.0975
+128,ONNX Runtime,4,1.1696
+128,ONNX Runtime,4,1.2535
+128,ONNX Runtime,4,1.2455
+128,ONNX Runtime,4,1.2535
+128,ONNX Runtime,4,1.2502
+128,ONNX Runtime,4,1.3086
+128,ONNX Runtime,4,1.281
+128,ONNX Runtime,4,1.2641
+128,ONNX Runtime,4,1.2653
+128,ONNX Runtime,4,1.2553
+128,ONNX Runtime,4,1.2609
+128,ONNX Runtime,4,1.2921
+128,ONNX Runtime,4,1.3529
+128,ONNX Runtime,4,1.2434
+128,ONNX Runtime,4,1.2462
+128,ONNX Runtime,4,1.2353
+128,ONNX Runtime,4,1.2334
+128,ONNX Runtime,4,1.2962
+128,ONNX Runtime,4,1.318
+128,ONNX Runtime,4,1.2737
+128,ONNX Runtime,4,1.2737
+128,ONNX Runtime,4,1.2649
+128,ONNX Runtime,4,1.2557
+128,ONNX Runtime,4,1.267
+128,ONNX Runtime,4,1.2614
+128,ONNX Runtime,4,1.2569
+128,ONNX Runtime,4,1.2698
+128,ONNX Runtime,4,1.2598
+128,ONNX Runtime,4,1.2691
+128,ONNX Runtime,4,1.2656
+128,ONNX Runtime,4,1.2886
+128,ONNX Runtime,4,1.2628
+128,ONNX Runtime,4,1.2413
+128,ONNX Runtime,4,1.2462
+128,ONNX Runtime,4,1.2843
+128,ONNX Runtime,4,1.2526
+128,ONNX Runtime,4,1.2446
+128,ONNX Runtime,4,1.2406
+128,ONNX Runtime,4,1.2355
+128,ONNX Runtime,4,1.2401
+128,ONNX Runtime,4,1.2502
+128,ONNX Runtime,4,1.2384
+128,ONNX Runtime,4,1.3068
+128,ONNX Runtime,4,1.3208
+128,ONNX Runtime,4,1.2786
+128,ONNX Runtime,4,1.3021
+128,ONNX Runtime,4,1.3039
+128,ONNX Runtime,4,1.3074
+128,ONNX Runtime,4,1.277
+128,ONNX Runtime,4,1.2501
+128,ONNX Runtime,4,1.2463
+128,ONNX Runtime,4,1.2819
+128,ONNX Runtime,4,1.3127
+128,ONNX Runtime,4,1.3378
+128,ONNX Runtime,4,1.275
+128,ONNX Runtime,4,1.3162
+128,ONNX Runtime,4,1.3271
+128,ONNX Runtime,4,1.3006
+128,ONNX Runtime,4,1.2686
+128,ONNX Runtime,4,1.2674
+128,ONNX Runtime,4,1.2472
+128,ONNX Runtime,4,1.2468
+128,ONNX Runtime,4,1.2672
+128,ONNX Runtime,4,1.2517
+128,ONNX Runtime,4,1.2506
+128,ONNX Runtime,4,1.2473
+128,ONNX Runtime,4,1.2499
+128,ONNX Runtime,4,1.281
+128,ONNX Runtime,4,1.2649
+128,ONNX Runtime,4,1.2556
+128,ONNX Runtime,4,1.2649
+128,ONNX Runtime,4,1.2522
+128,ONNX Runtime,4,1.2491
+128,ONNX Runtime,4,1.2688
+128,ONNX Runtime,4,1.2473
+128,ONNX Runtime,4,1.2543
+128,ONNX Runtime,4,1.2786
+128,ONNX Runtime,4,1.2453
+128,ONNX Runtime,4,1.245
+128,ONNX Runtime,4,1.2436
+128,ONNX Runtime,4,1.2744
+128,ONNX Runtime,4,1.2596
+128,ONNX Runtime,4,1.2605
+128,ONNX Runtime,4,1.2572

@@ -1,0 +1,6 @@
+source published peak (Intel Core i5-14400F; Intel ARK i5-14400F (frequencies, 76.8 GB/s); FLOP/cycle from AVX2 FMA width (2 FMA units x 8 fp32 lanes x 2 on P-cores, half on E-cores))
+peak_gflops 1126.40
+peak_bw_gbs 76.80
+ridge_flop_per_byte 14.667
+measured_best_matmul_gflops 765.14
+measured_best_add_gbs 69.46

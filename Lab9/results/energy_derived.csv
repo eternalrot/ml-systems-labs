@@ -1,0 +1,4 @@
+,value
+training_10_epochs_extrapolated_kwh,0.0020918485183883707
+energy_per_inference_kwh,7.519135342513402e-09
+inferences_equal_to_one_10_epoch_training,278203.33364143624

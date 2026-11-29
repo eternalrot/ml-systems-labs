@@ -1,0 +1,37 @@
+seed: 42
+data:
+  root: ../data
+  pool_images: 128               # fixed test images used as benchmark inputs (chosen with seed 42)
+protocol:                        # see protocol.md - these numbers were fixed before any measurement
+  warmup: 10
+  repetitions: 100
+  repetitions_large: 30          # only for 2048x2048 matmul and the 2^26 element-wise add (each call is slow)
+  single_sample_threads: 1
+cold_start:
+  fresh_processes: 5
+  calls_recorded: 110            # first 10 calls (no warm-up) + 100 repetitions
+throughput:
+  batch_sizes: [1, 2, 4, 8, 16, 32, 64, 128]
+  knee_gain: 1.10                # throughput has "stopped improving" when doubling the batch gains < 10 %
+threads:
+  counts: [1, 2, 4, 8, max]      # max = os.cpu_count() (logical CPUs)
+  batch_sizes: [1, 128]
+roofline:
+  matmul_sizes: [128, 256, 512, 1024, 2048]
+  add_sizes: [65536, 262144, 1048576, 4194304, 16777216, 67108864]   # 2^16 ... 2^26 floats
+hardware:                        # published peak of this CPU, filled in after the run (see report.md)
+  cpu_name: "Intel Core i5-14400F"
+  peak_gflops_fp32: 1126.4       # all cores, FP32, theoretical at max turbo: 6 P-cores x 32 FLOP/cycle x 4.7 GHz + 4 E-cores x 16 FLOP/cycle x 3.5 GHz
+  peak_bw_gbs: 76.8             # theoretical DRAM bandwidth, dual channel
+  source: "Intel ARK i5-14400F (frequencies, 76.8 GB/s); FLOP/cycle from AVX2 FMA width (2 FMA units x 8 fp32 lanes x 2 on P-cores, half on E-cores)"
+energy:
+  country_iso_code: POL
+  train_epochs: 2                # a full run is 10 epochs (Lab 8); I measure 2 and scale up
+  inference_calls: 20000         # single-sample calls
+compare:
+  rounds: 5                      # independent rounds per runtime, order alternates (ABBA...)
+  batch_sizes: [1, 128]
+  alpha: 0.05
+onnx:
+  opset: 17
+  tolerance: 1.0e-4

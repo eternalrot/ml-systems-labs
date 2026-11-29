@@ -1,0 +1,7 @@
+batch,runtime,threads,round_medians_ms,mean_of_medians_ms,run_to_run_range_pct,run_to_run_cv_pct,pytorch_over_onnx_ratio,mannwhitney_p,ranges_separated,verdict
+1,PyTorch,1,0.2878 0.2824 0.2901 0.2956 0.3032,0.29181,7.09366,2.70782,,,,
+1,ONNX Runtime,1,0.1041 0.1038 0.1046 0.1108 0.1159,0.10781,11.22345,4.97211,,,,
+1,comparison,,,2.70671,,,2.70671,0.00794,True,difference exceeds run-to-run variation
+128,PyTorch,16,3.7862 3.7847 3.7815 3.7682 3.8830,3.8007,3.01918,1.22408,,,,
+128,ONNX Runtime,16,1.2696 1.2752 1.3089 1.2714 1.2634,1.27773,3.561,1.40599,,,,
+128,comparison,,,2.97457,,,2.97457,0.00794,True,difference exceeds run-to-run variation
