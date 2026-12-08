@@ -1,0 +1,35 @@
+name: Lab 10 CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      broken_model:
+        description: "Deploy the deliberately broken (untrained) model to show a failing run"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: Lab10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: Lab10/requirements.txt
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Run tests (unit, API, regression)
+        env:
+          # empty on a normal push; the manual "broken_model" run points the service at an untrained model
+          LAB10_MODEL_PATH: ${{ inputs.broken_model && 'tests/data/broken_model.onnx' || '' }}
+        run: python -m pytest -v

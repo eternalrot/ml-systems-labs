@@ -81,5 +81,22 @@ python src/lab8.py        # manual quantization, dynamic + static quantization, 
 ```
 Results in `Lab8/results/`, write-up in `Lab8/report.md`.
 
+## Lab 9
+```bash
+cd Lab9
+python src/lab9.py        # protocol.md steps: latency, throughput, threads, roofline, energy, PyTorch vs ONNX Runtime (about 10-15 min)
+```
+Close other apps and plug the laptop in first (see `Lab9/protocol.md`). Needs `Lab8/checkpoints/float_models.pt` from Lab 8. Results in `Lab9/results/`, write-up in `Lab9/report.md`.
+
+## Lab 10
+```bash
+cd Lab10
+python -m pytest -v                         # unit, API and regression tests (also run by GitHub Actions on every push)
+python -m uvicorn service.main:app          # FastAPI service for the distilled student (ONNX Runtime)
+python loadtest/run_loadtest.py             # Locust, 1/10/50/100 users (needs requirements-loadtest.txt)
+python monitoring/simulate_drift.py         # drift detection and retraining-policy demo
+```
+Service, tests, CI, load test and monitoring in `Lab10/`, write-up in `Lab10/report.md`. The workflow is `.github/workflows/lab10-ci.yml`.
+
 ## Project
-Baseline milestone of the individual project: data pipeline (from Lab 4), trained baseline model and `metrics.json`; see `Project/README.md`.
+Individual project: data pipeline (from Lab 4), trained baseline model, `metrics.json` and a deployed prototype (`Project/service`); see `Project/README.md`.

@@ -5,3 +5,7 @@ __pycache__/
 *.pyc
 checkpoints/
 Lab8/models/
+Lab9/models/
+!Lab10/tests/data/
+Lab10/logs/*.jsonl
+Lab10/results/loadtest/

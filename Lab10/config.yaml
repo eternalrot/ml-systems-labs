@@ -1,0 +1,23 @@
+model:
+  path: model/distilled_student_fp32.onnx   # distilled student, fp32 ONNX (Lab 7 + Lab 8), see report.md
+  name: distilled_student_fp32
+  ort_threads: 1                            # one thread per request, concurrency comes from the server
+  classes: [T-shirt/top, Trouser, Pullover, Dress, Coat, Sandal, Shirt, Sneaker, Bag, Ankle boot]
+preprocessing:                              # same constants as the training code (Lab 6-8)
+  mean: 0.2860
+  std: 0.3530
+  range_tolerance: 0.001
+lab8:
+  test_accuracy: 0.9043                     # distilled student, full Fashion-MNIST test set (Lab 8)
+  regression_margin: 0.02                   # regression threshold = 0.9043 - 0.02
+logging:
+  path: logs/requests.jsonl
+drift:
+  features: [mean, std]                     # per-image mean and std of the normalised pixels
+  window_requests: 300                      # recent window compared with the reference
+  ks_p_threshold: 0.01
+  psi_threshold: 0.2
+  psi_bins: 10
+retraining:
+  consecutive_alert_days: 3
+  max_accuracy_drop: 0.05                   # absolute, 5 percentage points below the Lab 8 accuracy

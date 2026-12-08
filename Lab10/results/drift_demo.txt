@@ -1,0 +1,30 @@
+day 1 (normal), 300 requests, labelled accuracy 0.910
+  mean  KS=0.027 p=9.81e-01 PSI=0.021 (mean ref -0.005 -> recent -0.005) ok
+  std   KS=0.037 p=8.13e-01 PSI=0.020 (mean ref +0.907 -> recent +0.898) ok
+  drift alert: False
+  retraining (drift rule only, 3 consecutive days): no
+  retraining (drift rule + accuracy rule): no
+day 2 (normal), 300 requests, labelled accuracy 0.890
+  mean  KS=0.071 p=1.08e-01 PSI=0.021 (mean ref -0.005 -> recent +0.032) ok
+  std   KS=0.048 p=5.06e-01 PSI=0.057 (mean ref +0.907 -> recent +0.907) ok
+  drift alert: False
+  retraining (drift rule only, 3 consecutive days): no
+  retraining (drift rule + accuracy rule): no
+day 3 (SHIFTED +0.6), 300 requests, labelled accuracy 0.680
+  mean  KS=0.557 p=7.17e-83 PSI=4.198 (mean ref -0.005 -> recent +0.541) ALERT
+  std   KS=0.270 p=1.01e-18 PSI=1.556 (mean ref +0.907 -> recent +0.843) ALERT
+  drift alert: True
+  retraining (drift rule only, 3 consecutive days): no
+  retraining (drift rule + accuracy rule): TRIGGER - accuracy dropped 22.4 points (> 5) below baseline
+day 4 (SHIFTED +0.6), 300 requests, labelled accuracy 0.743
+  mean  KS=0.601 p=7.46e-98 PSI=3.947 (mean ref -0.005 -> recent +0.575) ALERT
+  std   KS=0.269 p=1.63e-18 PSI=1.588 (mean ref +0.907 -> recent +0.870) ALERT
+  drift alert: True
+  retraining (drift rule only, 3 consecutive days): no
+  retraining (drift rule + accuracy rule): TRIGGER - accuracy dropped 16.1 points (> 5) below baseline
+day 5 (SHIFTED +0.6), 300 requests, labelled accuracy 0.707
+  mean  KS=0.555 p=4.65e-82 PSI=3.808 (mean ref -0.005 -> recent +0.545) ALERT
+  std   KS=0.275 p=2.27e-19 PSI=1.607 (mean ref +0.907 -> recent +0.848) ALERT
+  drift alert: True
+  retraining (drift rule only, 3 consecutive days): TRIGGER
+  retraining (drift rule + accuracy rule): TRIGGER - drift alert on 3 consecutive days; accuracy dropped 19.8 points (> 5) below baseline
