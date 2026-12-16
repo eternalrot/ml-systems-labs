@@ -100,3 +100,13 @@ Service, tests, CI, load test and monitoring in `Lab10/`, write-up in `Lab10/rep
 
 ## Project
 Individual project: data pipeline (from Lab 4), trained baseline model, `metrics.json` and a deployed prototype (`Project/service`); see `Project/README.md`.
+
+## Lab 11
+```bash
+cd Lab11
+python src/vision.py      # corruption curves, FGSM, adversarial training, bit-flip stretch
+python src/fairness.py    # Adult fairness audit + reweighing
+cd ../Project
+python src/harden.py analyse && python src/harden.py fix   # project hardening
+```
+Robustness, fairness and the model card are in `Lab11/` (write-up `Lab11/report.md`, `Lab11/model_card.md`); project hardening notes are in `Project/HARDENING.md`.

@@ -1,0 +1,6 @@
+variant,threshold,accuracy,f1,recall,precision,auc,worst_slice_f1,mean_f1_of_5_worst_slices,min_slice_recall,f1_wrong_category_25pct,f1_missing_numeric_25pct,f1_noise_sigma_0.5
+plain (retrained),0.0,0.0006,0.0048,0.0167,0.0127,0.0001,0.0205,0.0049,0.0151,0.009,0.0078,0.0069
++ validation threshold,0.0361,0.01,0.0025,0.0405,0.0369,0.0001,0.0159,0.0089,0.0258,0.0074,0.0065,0.0027
++ class weight 2,0.0,0.0025,0.0026,0.0213,0.0141,0.0012,0.0275,0.0238,0.0225,0.0183,0.0066,0.0068
++ corruption augmentation 15%,0.0,0.001,0.0097,0.0239,0.0132,0.0002,0.0346,0.0191,0.0208,0.0116,0.0102,0.0072
+hardened: class weight 2 + augmentation 15% + validation threshold,0.0755,0.0121,0.0012,0.0567,0.0467,0.0004,0.0208,0.0155,0.0258,0.0066,0.0025,0.002

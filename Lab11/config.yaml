@@ -1,0 +1,31 @@
+seed: 42
+data:
+  fmnist_raw: ../data/FashionMNIST/raw          # idx files downloaded in Lab 8
+  val_size: 5000
+  normalize_mean: 0.2860
+  normalize_std: 0.3530
+train:                                          # same recipe as Lab 7/8
+  epochs: 10
+  batch_size: 128
+  lr: 0.001
+corruption:
+  noise_sigma: [0, 0.05, 0.1, 0.2]
+  blur_radius: [0, 1, 2]
+  brightness: [0.5, 0.75, 1.0, 1.25, 1.5]
+fgsm:
+  eps: [0, 0.01, 0.02, 0.03, 0.05, 0.1]         # 0.03 is added to the lab's list because it is the training epsilon
+  train_eps: 0.03
+  clean_share: 0.5
+bitflip:
+  flips_per_trial: 200
+  trials: 10
+  eval_images: 2000
+adult:
+  train_csv: ../Project/data/processed/adult_train_processed.csv
+  test_csv: ../Project/data/processed/adult_test_processed.csv
+  baseline_pt: ../Project/models/baseline.pt
+  epochs: 20
+  batch_size: 256
+  lr: 0.001
+  seeds: [42, 43, 44, 45, 46]
+  min_group_for_headline: 400                   # race groups smaller than this are shown but not used for the headline gap

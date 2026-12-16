@@ -9,3 +9,5 @@ Lab9/models/
 !Lab10/tests/data/
 Lab10/logs/*.jsonl
 Lab10/results/loadtest/
+Lab11/checkpoints/
+Project/hardening/__pycache__/

@@ -1,0 +1,25 @@
+model,corruption,severity,accuracy
+standard,Gaussian noise (sigma),0.0,0.9152
+standard,Gaussian noise (sigma),0.05,0.896
+standard,Gaussian noise (sigma),0.1,0.8621
+standard,Gaussian noise (sigma),0.2,0.7088
+standard,Blur (radius),0.0,0.9152
+standard,Blur (radius),1.0,0.8505
+standard,Blur (radius),2.0,0.605
+standard,Brightness (factor),0.5,0.8707
+standard,Brightness (factor),0.75,0.9126
+standard,Brightness (factor),1.0,0.9152
+standard,Brightness (factor),1.25,0.9089
+standard,Brightness (factor),1.5,0.9003
+adversarially trained,Gaussian noise (sigma),0.0,0.9038
+adversarially trained,Gaussian noise (sigma),0.05,0.9032
+adversarially trained,Gaussian noise (sigma),0.1,0.8919
+adversarially trained,Gaussian noise (sigma),0.2,0.7835
+adversarially trained,Blur (radius),0.0,0.9038
+adversarially trained,Blur (radius),1.0,0.8502
+adversarially trained,Blur (radius),2.0,0.6365
+adversarially trained,Brightness (factor),0.5,0.8672
+adversarially trained,Brightness (factor),0.75,0.8992
+adversarially trained,Brightness (factor),1.0,0.9038
+adversarially trained,Brightness (factor),1.25,0.9012
+adversarially trained,Brightness (factor),1.5,0.8992

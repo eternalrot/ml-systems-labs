@@ -1,0 +1,11 @@
+method,seed,accuracy,sex_DP_diff,sex_EO_diff,race_DP_diff,race_EO_diff
+baseline (no mitigation),42,0.8638,0.1634,0.0611,0.136,0.0854
+baseline (no mitigation),43,0.8651,0.1621,0.0591,0.1415,0.0722
+baseline (no mitigation),44,0.8633,0.1649,0.0626,0.1372,0.0635
+baseline (no mitigation),45,0.8647,0.1647,0.0631,0.1343,0.063
+baseline (no mitigation),46,0.8626,0.1567,0.0641,0.1211,0.0638
+reweighing on sex,42,0.8573,0.0912,0.1275,0.1355,0.0717
+reweighing on sex,43,0.8571,0.1064,0.0987,0.1482,0.0801
+reweighing on sex,44,0.8557,0.0789,0.1543,0.1217,0.0598
+reweighing on sex,45,0.861,0.099,0.1056,0.1239,0.0652
+reweighing on sex,46,0.8538,0.0716,0.1628,0.0967,0.0495

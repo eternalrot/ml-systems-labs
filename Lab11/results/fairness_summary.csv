@@ -1,0 +1,3 @@
+method,accuracy_mean,accuracy_std,sex_DP_diff_mean,sex_DP_diff_std,sex_EO_diff_mean,sex_EO_diff_std,race_DP_diff_mean,race_DP_diff_std,race_EO_diff_mean,race_EO_diff_std
+baseline (no mitigation),0.8639,0.001,0.1623,0.0034,0.062,0.002,0.134,0.0077,0.0696,0.0096
+reweighing on sex,0.857,0.0027,0.0894,0.0143,0.1298,0.0285,0.1252,0.0191,0.0652,0.0116

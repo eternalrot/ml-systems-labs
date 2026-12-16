@@ -1,0 +1,7 @@
+{
+  "model": "models/hardened.pt",
+  "threshold": 0.41000000000000003,
+  "pos_weight": 2.0,
+  "augmentation": 0.15,
+  "seed": 42
+}
