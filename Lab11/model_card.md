@@ -1,6 +1,6 @@
 # Model card: Adult income classifier (project model)
 
-Pavlo Budko, ID 72591, ML Systems, Vistula University. Numbers marked (see results) are filled from `Lab11/results/` and `Project/hardening/` after the final run.
+Pavlo Budko, ID 72591, ML Systems, Vistula University. Numbers come from `Lab11/results/` and `Project/hardening/`.
 
 ## Model details
 - Type: MLP 107-128-64-1 (22,145 parameters), ReLU, sigmoid output, PyTorch; exported to ONNX for the prototype service.
@@ -20,7 +20,7 @@ Pavlo Budko, ID 72591, ML Systems, Vistula University. Numbers marked (see resul
 | model | accuracy | F1 | recall | AUC |
 |---|---|---|---|---|
 | baseline | 0.863 | 0.693 | 0.646 | 0.916 |
-| hardened | see `Project/HARDENING.md` | | | |
+| hardened (mean of 3 seeds) | 0.845 | 0.698 | 0.748 | 0.915 |
 
 Fairness (five seeds, see `Lab11/results/fairness_summary.csv` and `fairness_groups.csv`): per-group accuracy, positive rate, TPR, FPR; demographic parity difference and equalized odds difference for sex and race, before and after reweighing on sex.
 
@@ -28,7 +28,7 @@ Robustness (`Project/hardening/`): F1 under noise, missing numeric values and wr
 
 ## Limitations
 - Low recall for groups with a low share of positives (for example Handlers-cleaners, education-num up to 8, age under 25): the model is conservative at threshold 0.5.
-- Drops quickly when category values are wrong (F1 0.69 to 0.60 at 25% wrong categories).
+- Drops quickly when category values are wrong (F1 0.69 to 0.60 at 25% wrong categories; 0.67 after hardening).
 - Group fairness metrics for small race groups are noisy; the headline race gap uses only groups with n of at least 400.
 - Removing sex and race from the inputs does not remove bias: other columns (relationship, marital status, occupation, hours) are correlated with them.
 - Reweighing on sex lowers the demographic parity gap but can raise the equalized odds gap; the two criteria cannot both be satisfied when base rates differ.
@@ -46,5 +46,5 @@ Robustness (`Project/hardening/`): F1 under noise, missing numeric values and wr
 - Intended use: course demo of image classification and robustness; not for real clothing or safety-related decisions.
 - Data: Fashion-MNIST (60K train, 10K test), clean studio-like images only.
 - Metrics: clean accuracy, accuracy under noise / blur / brightness changes, accuracy under FGSM for eps 0 to 0.1 (see `Lab11/results/`).
-- Limitations: drops quickly under strong blur and under FGSM (white-box, single step; other attacks such as PGD are stronger and were not tested); adversarial training costs clean accuracy; int8 weight bit flips tested only for the standard model.
+- Limitations: drops quickly under strong blur and under FGSM (white-box, single step; other attacks such as PGD are stronger and were not tested); adversarial training costs clean accuracy; random int8 weight bit flips (200 per trial) changed accuracy by less than 1 point for the standard model.
 - Ethical considerations: low risk because the task is clothing; the same recipe on a real-world system would need a stronger threat model.
